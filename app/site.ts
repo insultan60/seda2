@@ -21,6 +21,8 @@ export const AGENT = {
   email: "alexandra.kerr@compass.com",
   brokerage: "Compass",
   instagram: "https://instagram.com/alexandrakerrlarealestate",
+  /** Her Google Business Profile. Every printed office address links here. */
+  mapUrl: "https://www.google.com/maps/place/Alexandra+Kerr,+Real+Estate+Professional/@34.0981458,-118.3318844,17z/data=!3m1!4b1!4m6!3m5!1s0x80c2bfb911188413:0xb4deb0a7b2892059!8m2!3d34.0981458!4d-118.3318844!16s%2Fg%2F11vq55jb8l",
   office: {
     street: "6430 W Sunset Blvd, 6th Floor",
     city: "Los Angeles",

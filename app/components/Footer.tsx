@@ -1,3 +1,4 @@
+import { AGENT } from "../site";
 import Link from "next/link";
 import { FOOTER_EXPLORE, FOOTER_RESOURCES, isExternal, type NavLink } from "./nav";
 
@@ -33,8 +34,10 @@ export default function Footer() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img className="footer__compass" src="/assets/compass-white.png" alt="Compass" />
           <address className="footer__office-addr">
-            6430 W Sunset Blvd, 6th Floor<br />
-            Los Angeles, CA 90028<br />
+            <a href={AGENT.mapUrl} target="_blank" rel="noopener noreferrer">
+              6430 W Sunset Blvd, 6th Floor<br />
+              Los Angeles, CA 90028
+            </a><br />
             <a href="tel:+13235936999">(323) 593‑6999</a>
           </address>
           <div className="footer__badges" aria-label="Affiliations">

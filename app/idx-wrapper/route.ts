@@ -128,8 +128,8 @@ export async function GET(request: Request) {
       <h3>Office</h3>
       <img class="footer__compass" src="${origin}/assets/compass-white.png" alt="Compass">
       <address class="footer__office-addr">
-        ${esc(AGENT.office.street)}<br>
-        ${esc(AGENT.office.city)}, ${AGENT.office.region} ${AGENT.office.postalCode}<br>
+        <a href="${esc(AGENT.mapUrl)}" target="_blank" rel="noopener noreferrer">${esc(AGENT.office.street)}<br>
+        ${esc(AGENT.office.city)}, ${AGENT.office.region} ${AGENT.office.postalCode}</a><br>
         <a href="tel:${tel(AGENT.office.phone)}">${pretty(AGENT.office.phone)}</a>
       </address>
       <div class="footer__badges" aria-label="Affiliations"><span>REALTOR®</span><span>EQUAL HOUSING</span><span>DRE# ${AGENT.license}</span></div>

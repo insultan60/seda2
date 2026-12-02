@@ -1,3 +1,4 @@
+import { AGENT } from "../site";
 import type { Metadata } from "next";
 import Link from "next/link";
 import "./about.css";
@@ -99,7 +100,7 @@ export default function AboutPage() {
             <article className="ab-card">
               <span className="ab-card-ic"><Icon.Location /></span>
               <p className="ab-card-label">Office</p>
-              <p className="ab-card-text">Compass · 6430 W Sunset Blvd, 6th Floor, Los Angeles, CA 90028</p>
+              <p className="ab-card-text">Compass · <a href={AGENT.mapUrl} target="_blank" rel="noopener noreferrer">6430 W Sunset Blvd, 6th Floor, Los Angeles, CA 90028</a></p>
             </article>
 
             <article className="ab-card">

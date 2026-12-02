@@ -1,3 +1,4 @@
+import { AGENT } from "./site";
 import Image from "next/image";
 import Link from "next/link";
 import type { CSSProperties } from "react";
@@ -138,8 +139,10 @@ export default async function Home() {
             <img className="hero__compass" src="/assets/compass-white.png" alt="Compass" />
             <a className="hero__contact-link" href="/contact">Let&rsquo;s Connect</a>
             <p className="hero__contact-office">
-              6430 W Sunset Blvd, 6th Floor<br />
-              Los Angeles, CA 90028<br />
+              <a href={AGENT.mapUrl} target="_blank" rel="noopener noreferrer">
+                6430 W Sunset Blvd, 6th Floor<br />
+                Los Angeles, CA 90028
+              </a><br />
               <a href="tel:+13235936999">(323) 593‑6999</a>
             </p>
           </div>
@@ -467,14 +470,14 @@ export default async function Home() {
           <div className="ck-map__head reveal">
             <p className="eyebrow">Find Us</p>
             <h2>Visit the Office</h2>
-            <p>6430 W Sunset Blvd, 6th Floor, Los Angeles, CA 90028</p>
+            <p><a href={AGENT.mapUrl} target="_blank" rel="noopener noreferrer">6430 W Sunset Blvd, 6th Floor, Los Angeles, CA 90028</a></p>
           </div>
           <iframe
             className="ck-map__frame"
             title="Alexandra Kerr office location"
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
-            src="https://maps.google.com/maps?q=6430%20W%20Sunset%20Blvd%2C%20Los%20Angeles%2C%20CA%2090028&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            src="https://maps.google.com/maps?q=Alexandra%20Kerr%2C%20Real%20Estate%20Professional%2C%206430%20W%20Sunset%20Blvd%2C%20Los%20Angeles%2C%20CA%2090028&ll=34.0981458,-118.3318844&t=&z=16&ie=UTF8&iwloc=&output=embed"
           />
         </div>
       </section>
