@@ -52,6 +52,126 @@ export type Post = {
 // Newest first. `img` values are stock placeholders pending the real article art.
 export const POSTS: Post[] = [
   {
+    slug: "how-to-sell-your-house-in-hollywood-hills",
+    title: "How to Sell Your House in Hollywood Hills",
+    seoTitle: "How to Sell Your House in Hollywood Hills (2026 Guide)",
+    description:
+      "Selling in the Hollywood Hills? Learn how to price from your pocket, prepare records, handle fire-zone disclosures and close with confidence.",
+    date: "December 7, 2026",
+    iso: "2026-12-07",
+    tag: "Selling",
+    excerpt:
+      "Selling a house in the Hollywood Hills is not like selling in the flats. The value sits in the view, the lot, the privacy and the access, and the paperwork follows the hillside. Here is the process in the order it happens.",
+    img: "/properties/1954-pinehurst/deck-longshot.jpg",
+    imgAlt: "The deck of a Hollywood Hills home overlooking the canyon",
+    body: [
+      { k: "p", t: "Selling a house in the Hollywood Hills is not like selling in the flats. The value sits in the view, the lot, the privacy and the access, and the paperwork follows the hillside. This guide walks you through the process in the order it happens, so you know what to do first and what can wait." },
+
+      { k: "h2", t: "Why Selling in the Hollywood Hills Is Different" },
+      { k: "p", t: "If you want to sell your house in Hollywood Hills, start with the ground it sits on. Most homes here are built on steep lots, often on a flat building area known as a pad. Buyers pay for the view, the privacy and the setting, and they look hard at slope, walls, access and fire risk before they commit." },
+      { k: "p", t: "That changes how you price, prepare and present the home. A buyer comparing your house with a flat-lot sale a mile away is comparing two different products." },
+      { k: "p", t: "The neighborhood itself also runs wide. The [Hollywood Hills neighborhood guide](/neighborhoods/hollywood-hills) covers ZIP codes 90046, 90068 and 90069, and the east side near Griffith Park and Lake Hollywood behaves differently from the west side toward Sunset Plaza and Mulholland. Recent sales we track in the area have ranged from about $1.7 million to $3.1 million, depending on the pocket, the view and the condition." },
+      { k: "p", t: "One more point to check early: some addresses near the Sunset Strip sit in West Hollywood, not the City of Los Angeles. City rules, such as the Residential Property Report below, apply only to City addresses. Confirm your jurisdiction first." },
+
+      { k: "h2", t: "Step 1: Price From the Pocket, Not the ZIP Code" },
+      { k: "p", t: "A citywide average will not tell you how your block behaves. Start with sales from the same pocket and adjust for what buyers actually weigh: view, lot usability, access, parking, privacy and condition." },
+      { k: "p", t: "A few things move the number more than sellers expect:" },
+      {
+        k: "ul",
+        items: [
+          "**The view.** Unobstructed canyon, city or reservoir views carry the most weight. Views are generally not protected unless a recorded easement or neighborhood rule says so, which is why buyers ask.",
+          "**The usable pad.** Flat, usable outdoor space is rare on a hillside lot and buyers pay for it.",
+          "**Road and parking.** A narrow road, a steep driveway or limited parking affects daily life and resale.",
+          "**Permit history.** Work that was never permitted can slow a sale or reduce what a buyer will offer.",
+        ],
+      },
+      { k: "p", t: "A free [home valuation](/home-valuation) from an agent who knows the street is a better starting point than an online estimate. Online tools do not see the retaining wall, the setback or the view line." },
+      { k: "p", t: "Price for the market you have. If you are weighing timing as well, our guide to the [best time to sell a house in Los Angeles](/journal/best-time-to-sell-a-house-in-los-angeles) shows how seasonality compares with preparation and price, especially for higher-priced homes." },
+
+      { k: "h2", t: "Step 2: Prepare the House and the Records" },
+      { k: "p", t: "Buyers in the hills read the paperwork as closely as they read the house. Gather it before you list." },
+      { k: "h3", t: "Records to pull" },
+      {
+        k: "ul",
+        items: [
+          "Permit history from the City, compared with the work that is actually on the property",
+          "Any geology or soils reports, and approval letters tied to grading or walls",
+          "Receipts and permits for the roof, drainage, retaining walls and major systems",
+          "If your home has a Mills Act contract, the recorded contract and a list of completed and remaining work. Our [Mills Act guide](/journal/mills-act-los-angeles) explains how it carries over to the next owner.",
+        ],
+      },
+      { k: "h3", t: "Order the City report early" },
+      { k: "p", t: "If your home is in the City of Los Angeles, the seller must provide a Residential Property Report to the buyer. [LADBS states](https://dbs.lacity.gov/services/zoning/residential-property-report) that it must be delivered before the agreement of sale is signed or before close of escrow, and lists a fee of $70.85 per report. Request it when you list so it is never the thing that holds up escrow." },
+      { k: "h3", t: "Fix what matters, skip what does not" },
+      { k: "p", t: "On a hillside, buyers' inspectors focus on retaining walls, drainage and foundations. Leaning or bulging walls, stair-step cracks and seepage are the signs to address or disclose first. Our [hillside buying guide](/journal/buying-a-hillside-home-in-the-hollywood-hills) lists what buyers will check, so you can see your home the way they will." },
+      { k: "h3", t: "Cosmetic work, without the upfront cost" },
+      { k: "p", t: "Through [Compass Concierge](/compass-concierge), Compass pays upfront for approved pre-sale work such as staging, painting, landscaping, and repairs. You repay the cost from your sale proceeds at closing. Two things to know: you remain responsible for the cost even if the home does not sell, and the no-interest treatment depends on the program's terms. Alexandra decides with you which improvements are worth doing and which are not." },
+
+      { k: "h2", t: "Step 3: Disclosures and Fire-Zone Paperwork" },
+      { k: "p", t: "California asks a lot of sellers, and hillside homes add a few items. Your agent will prepare the forms, but you should know what is coming." },
+      {
+        k: "ul",
+        items: [
+          "**Transfer Disclosure Statement.** California law requires sellers of one-to-four unit homes to disclose known conditions. The [Department of Real Estate's disclosure booklet](https://www.dre.ca.gov/files/pdf/re6.pdf) explains the forms in plain terms.",
+          "**Natural Hazard Disclosure.** You must also say whether the property sits in a mapped hazard area. [Nolo's overview](https://www.nolo.com/legal-encyclopedia/residential-home-sellers-california-your-disclosure-obligations.html) notes that this covers areas such as flood zones, substantial forest fire risk and earthquake fault zones.",
+          "**Defensible space documentation.** Under Civil Code 1102.19, sellers of homes in a High or Very High Fire Hazard Severity Zone must give the buyer documentation that the property meets defensible space requirements. Inside the City of Los Angeles, this applies to the Very High zone. Nearly all of the Hollywood Hills falls in that zone, so plan for it.",
+        ],
+      },
+      { k: "p", t: "You can look up your address on the [CAL FIRE Fire Hazard Severity Zone viewer](https://egis.fire.ca.gov/FHSZ/). Then ask your agent which local fire inspection applies to your sale, since the requirement and the process can differ by jurisdiction. Clear brush and trim overhanging branches well before you list. An inspector will check them." },
+      { k: "p", t: "Fire risk also shapes buyers' insurance quotes, and buyers know it. If your home has fire-hardening upgrades such as ember-resistant vents or a fire-rated roof, document them. They give a buyer a reason to feel confident. Our guide for [Hollywood Hills buyers](/journal/5-things-to-know-before-buying-a-hollywood-hills-home) shows how buyers think about insurance, which helps you prepare your answers." },
+
+      { k: "h2", t: "Step 4: Market the Setting, Access and Showings" },
+      { k: "p", t: "The photography and the story should show what makes the home worth owning: the view from the deck, the privacy of the lot, the light, the architecture. In a hillside market, a home with character sells on what it feels like to stand in it." },
+      { k: "p", t: "Then make the home easy to see:" },
+      {
+        k: "ul",
+        items: [
+          "**Show the approach.** Buyers will drive your road. Make sure the address is easy to find, the driveway is clear and there is a plan for guest parking.",
+          "**Be upfront about access.** If the road is private, know who maintains it and whether a written agreement exists. Buyers will ask.",
+          "**Choose your exposure.** Some owners prefer a quiet, limited rollout before a public launch. That can suit a privacy-minded seller. Talk it through with your agent, because limited exposure also means fewer buyers see the home.",
+          "**Qualify visitors.** At this price level, it is reasonable to ask for proof of funds before a showing.",
+        ],
+      },
+      { k: "p", t: "See how this looks in practice in our [portfolio of recent results](/properties), or read how we approach nearby markets in the [Sunset Strip neighborhood guide](/neighborhoods/sunset-strip) and the [Los Feliz neighborhood guide](/neighborhoods/los-feliz). If your home is a mid-century, our [mid-century modern buyer's guide](/journal/mid-century-modern-homes-los-angeles) explains what those buyers look for." },
+
+      { k: "h2", t: "Step 5: Offers, Escrow and Closing" },
+      { k: "p", t: "When offers arrive, price is only one line. Compare the whole package: financing, deposit, contingencies, timeline and certainty of closing." },
+      { k: "p", t: "Expect these hillside-specific moments in escrow:" },
+      {
+        k: "ol",
+        items: [
+          "**Inspections.** Wall, drainage and soil assessments by a structural or geotechnical engineer can take a week or two, so buyers often schedule them right away.",
+          "**Insurance.** Many buyers need written quotes before they remove contingencies. Homes in high fire zones can be harder to insure, which may lead to requests for time or a credit.",
+          "**Repair requests.** Decide in advance which repairs you will do, which you will credit and which you will decline.",
+          "**Financing.** Many hillside purchases need a jumbo loan, and lenders look closely at the property. An appraisal can come in below the contract price. Talk through that possibility with your agent before it happens.",
+          "**Closing.** Confirm all City and fire-zone documents are delivered, then close.",
+        ],
+      },
+      { k: "p", t: "A clean, well-documented file is your best protection. Buyers who see organized records tend to ask fewer questions and renegotiate less." },
+
+      { k: "h2", t: "What It Costs and What You May Owe" },
+      { k: "p", t: "California sellers commonly budget roughly 6% to 10% of the sale price for commissions, closing costs, prep and taxes, though your own number depends on the home and the work you choose to do. Two taxes deserve a closer look." },
+      { k: "h3", t: "City transfer taxes and Measure ULA" },
+      { k: "p", t: "For City of Los Angeles sales, the [Office of Finance](https://finance.lacity.gov/faq/measure-ula) lists a base transfer tax of 0.45%. Measure ULA adds 4% on sales above $5.4 million and under $10.9 million, and 5.5% at $10.9 million or more, for transactions closing after June 30, 2026. In practice the seller customarily pays it, so confirm who pays under your contract. Most Hollywood Hills homes sell below $5.4 million, so for many owners only the base tax applies. If your home may sell near a threshold, price and structure the sale with that in mind. The thresholds adjust each year." },
+      { k: "h3", t: "Capital gains" },
+      { k: "p", t: "If the home is your main residence, the IRS lets you [exclude up to $250,000 of gain, or $500,000 on a joint return](https://www.irs.gov/taxtopics/tc701), if you owned and lived in it for at least two of the five years before the sale. Gain above that may be taxable. Speak with a CPA before you list, because your basis, any rental use and your timing all matter." },
+      { k: "p", t: "Treat this section as a map of the questions to ask, and confirm the details with your tax advisor." },
+
+      { k: "faq" },
+
+      { k: "h2", t: "Ready to Sell Your House in Hollywood Hills?" },
+      { k: "p", t: "A good sale starts with a clear plan: the right price, a prepared house, tidy records and a presentation that fits the property. Alexandra Kerr, Estates Director at Compass, helps owners across the Hills do exactly that. [Get your home value](/home-valuation), [contact Alexandra](/contact) or call [(310) 795-1440](tel:+13107951440) for a no-obligation conversation. You can also read what past clients say on the [testimonials page](/testimonials) or [learn more about Alexandra](/about)." },
+      { k: "p", t: "This article is general information, not legal or tax advice. Rules, fees and thresholds change, so confirm current requirements before you list." },
+    ],
+    faq: [
+      { q: "Do I need to fix my retaining walls before I sell?", a: "Not always. Many sellers get an engineer's opinion, then either repair the issue or disclose it and let the price reflect it. Unaddressed problems tend to surface in the buyer's inspection, so it is better to know first." },
+      { q: "Do I need a Residential Property Report?", a: "If your home is in the City of Los Angeles, yes. The seller must provide it to the buyer. Homes in other jurisdictions, such as West Hollywood, follow different rules, so confirm your address early." },
+      { q: "Can I sell my Hollywood Hills house as-is?", a: "Yes, but selling as-is does not remove your disclosure duties. You still need to disclose known conditions and deliver the required reports." },
+      { q: "Does a fire zone make a home hard to sell?", a: "It makes the paperwork more important, not the sale impossible. Have your defensible space documentation ready, keep the property cleared, and be prepared for buyers who ask about insurance." },
+      { q: "How do I know what my home is worth?", a: "Start with a home valuation based on recent sales in your own pocket. Views, lot and access change the value too much for a citywide number to be reliable." },
+    ],
+  },
+  {
     slug: "best-time-to-sell-a-house-in-los-angeles",
     title: "When Is the Best Time to Sell a House in Los Angeles?",
     seoTitle: "Best Time to Sell a House in Los Angeles: What the Data Says",
