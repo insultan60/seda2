@@ -52,6 +52,127 @@ export type Post = {
 // Newest first. `img` values are stock placeholders pending the real article art.
 export const POSTS: Post[] = [
   {
+    slug: "celebrity-homes-in-hollywood-hills",
+    title: "Celebrity Homes in Hollywood Hills CA: Where Stars Live",
+    seoTitle: "Celebrity Homes in Hollywood Hills CA: Where Stars Live",
+    description:
+      "Explore celebrity homes in Hollywood Hills CA: the canyons, streets and landmark houses, how to see them respectfully, and what buying here costs.",
+    date: "December 9, 2026",
+    iso: "2026-12-09",
+    tag: "Buying",
+    excerpt:
+      "Celebrity homes in Hollywood Hills CA cluster on a handful of canyon roads and ridgelines, and most sit behind walls and hedges. Here is where stars have lived, which famous houses are worth knowing, and what it takes to buy in the same hills.",
+    img: "/properties/8573-franklin/01-pool-with-lounge-chairs-vertical.jpg",
+    imgAlt: "A pool and lounge chairs at a mid-century home in the Hollywood Hills",
+    body: [
+      { k: "p", t: "Celebrity homes in Hollywood Hills CA cluster on a handful of canyon roads and ridgelines, and most of them sit behind walls and hedges. That privacy is the whole point. This guide shows where stars have lived, which famous houses are worth knowing, and what it takes to buy in the same hills." },
+
+      { k: "h2", t: "Why Stars Choose the Hollywood Hills" },
+      { k: "p", t: "Privacy comes first. Hillside lots sit above the street, and many houses are screened by gates, walls and mature planting." },
+      { k: "p", t: "Views come second. From the ridge you can see the Hollywood Sign, downtown Los Angeles and the San Fernando Valley." },
+      { k: "p", t: "Work is the third reason. The major film and TV studios are a short drive away, which is why actors, musicians and directors have settled here for generations. One local tour operator says the Hills hold the highest concentration of famous residents in the city." },
+
+      { k: "h2", t: "Celebrity Homes in Hollywood Hills CA by Neighborhood" },
+      { k: "p", t: "The Hollywood Hills is not one neighborhood. It is a string of canyons and enclaves, and each has its own character and its own history with famous residents. You can see the full list on our [Hollywood Hills neighborhood page](/neighborhoods/hollywood-hills)." },
+      { k: "h3", t: "Mulholland Drive" },
+      { k: "p", t: "Mulholland Drive runs about 21 miles along the ridgeline and is named for civil engineer William Mulholland. Its eastern end meets the Hollywood Freeway near Cahuenga Boulevard, and the views take in the Valley, downtown and the Hollywood Sign." },
+      { k: "p", t: "Tour guides and reference sources link Jack Nicholson, Marlon Brando, Warren Beatty and Mary Tyler Moore to the road over the decades. David Lynch named a film after it and said you can feel the history of Hollywood there. Ownership changes often, so treat any list of residents as a snapshot." },
+      { k: "h3", t: "Laurel Canyon" },
+      { k: "p", t: "Laurel Canyon is the music neighborhood of the Hills. The Doors, the Eagles, Neil Young and Joni Mitchell are all tied to its roads, and Jim Morrison's former house is part of the local lore." },
+      { k: "p", t: "The canyon bookends the Sunset Strip, yet its roads feel far quieter than the city below. Today you will find rustic cottages, mid-century houses and rebuilt contemporary homes side by side." },
+      { k: "h3", t: "The Bird Streets and Doheny Estates" },
+      { k: "p", t: "The Bird Streets sit at the western edge of the Hills, above the Sunset Strip, and take their names from birds. Doheny Estates is a smaller, more exclusive pocket within the same Sunset Strip area." },
+      { k: "p", t: "Expect gated modern houses, big glass walls and long views. This is the top of the market, and our [Sunset Strip luxury real estate guide](/journal/luxury-real-estate-for-sale-sunset-strip) shows how prices climb as the view improves. You can also browse the [Sunset Strip neighborhood page](/neighborhoods/sunset-strip)." },
+      { k: "h3", t: "Nichols Canyon and Celebrity Row" },
+      { k: "p", t: "Upper Nichols Canyon is the stretch some residents call Celebrity Row. It is minutes from both Hollywood and the Valley, which makes the commute easy for people who work in production." },
+      { k: "p", t: "The late game-show host Alex Trebek donated land in the same area that became the Trebek Open Space. It is a small reminder that many famous neighbors here also care about keeping the hills green." },
+      { k: "h3", t: "Beachwood Canyon and Hollywoodland" },
+      { k: "p", t: "Upper Beachwood Canyon is Hollywoodland, one of the original Hills neighborhoods, developed in 1923 and named for the same project that put up the first Hollywood Sign. Lower Beachwood is mostly apartments, but the side streets climb into quiet residential hillsides." },
+      { k: "p", t: "The houses here lean toward 1920s Spanish and Mediterranean styles. Many sit near Lake Hollywood and Griffith Park, so hikers and homeowners share the same trails." },
+      { k: "img", src: "/properties/2861-n-beachwood/01-front.jpg", alt: "A Spanish-style home on a Beachwood Canyon hillside street", cap: "Beachwood Canyon, where 1920s Spanish and Mediterranean homes climb toward the Hollywood Sign." },
+
+      { k: "h2", t: "Famous Hollywood Hills Houses Worth Knowing" },
+      { k: "p", t: "Some of the best-known houses in the Hills are famous for their architects rather than their owners. Others are tied to a name that changed the neighborhood. Here are the ones that come up most often." },
+      {
+        k: "table",
+        head: ["House or street", "Where", "Why it matters"],
+        rows: [
+          ["Stahl House (Case Study House No. 22)", "Woods Drive", "Designed by Pierre Koenig, listed on the National Register of Historic Places and Los Angeles Historic-Cultural Monument No. 670"],
+          ["Chemosphere", "Torreyson Drive", "John Lautner's 1960 octagonal house on a single concrete column, a famous example of hillside engineering"],
+          ["David Lynch's compound", "Hollywood Hills", "The filmmaker's artful estate, reported as sold after his death"],
+          ["Jim Morrison's former house", "Laurel Canyon", "Part of the canyon's rock and roll history"],
+          ["Mulholland estates", "Mulholland corridor", "Long-time base for Jack Nicholson and other stars"],
+        ],
+      },
+      { k: "p", t: "We left out exact addresses for private residences on purpose. Most of these homes are lived-in properties, and the people inside deserve their privacy." },
+      { k: "p", t: "If you like this architecture, read our [mid-century modern homes buyer's guide](/journal/mid-century-modern-homes-los-angeles). It covers the architects, the inspection issues and the historic rules that come with these houses." },
+
+      { k: "h2", t: "Hollywood Hills vs Beverly Hills and Bel Air: Why Celebrity Lists Get It Wrong" },
+      { k: "p", t: "Many online lists of Hollywood Hills celebrity homes quietly mix in houses from other neighborhoods. The Platinum Triangle is Beverly Hills, Holmby Hills and Bel Air, and a lot of famous addresses belong to it rather than to the Hills." },
+      { k: "p", t: "The Playboy Mansion, for example, is generally placed in Holmby Hills. Marilyn Monroe's last home is in Brentwood. If a list puts them in the Hollywood Hills, check the source before you trust the rest of it." },
+      { k: "p", t: "Our own [guide to the wealthiest neighborhoods in Los Angeles](/journal/wealthiest-neighborhoods-in-los-angeles) shows how these areas compare on income and price." },
+
+      { k: "h2", t: "How to See Celebrity Homes Respectfully" },
+      { k: "p", t: "You can drive past, but these are private homes. A few habits keep the visit polite and safe." },
+      {
+        k: "ul",
+        items: [
+          "**Stay on public roads.** Do not stop in front of a house or block a driveway.",
+          "**Drive slowly.** Hillside streets twist and narrow, so a co-pilot with the map helps.",
+          "**Skip the address hunt for current residents.** People buy, sell and move often, so published lists go stale fast.",
+          "**Book a guided tour if you want names.** Operators give commentary and know which roads work for larger vehicles.",
+          "**Use public places.** Runyon Canyon is a dog-friendly park known for sightings, and Griffith Park, Bronson Caves and Yamashiro offer the same views and film history without disturbing anyone's home.",
+        ],
+      },
+
+      { k: "h2", t: "What Celebrity-Style Homes in the Hollywood Hills Cost" },
+      { k: "p", t: "Celebrity ownership makes headlines, but the market runs on lots, views and condition. This snapshot shows where prices sit today." },
+      {
+        k: "table",
+        head: ["Data point", "Figure", "Source"],
+        rows: [
+          ["Active Hollywood Hills listings", "376", "Ruby Home, October 9, 2026"],
+          ["Median list price", "$2,872,500", "Ruby Home, October 9, 2026"],
+          ["Average price per square foot", "About $1,452", "Ruby Home, October 9, 2026"],
+          ["Average days on market", "88", "Ruby Home, October 9, 2026"],
+          ["Our recent Hollywood Hills sales", "$1,735,000 to $3,130,000", "Alexandra Kerr's sold homes"],
+          ["Top Bird Streets sales", "$70 million and above", "Forbes Global Properties, via Joyce Rey (2022)"],
+        ],
+      },
+      { k: "p", t: "The Bird Streets figure is an older ceiling, not a typical price. Treat these numbers as a starting point and ask for a current report, because the market moves." },
+      { k: "p", t: "Wondering what your own hillside home would fetch? Request a [home valuation](/home-valuation). If you plan to sell, our guide on [how to sell your house in Hollywood Hills](/journal/how-to-sell-your-house-in-hollywood-hills) explains pricing, disclosures and fire-zone paperwork, and Compass Concierge can cover prep costs until closing." },
+      { k: "img", src: "/properties/8573-franklin/mid-century-original-spiral-staircase.jpg", alt: "An original mid-century spiral staircase in a Hollywood Hills home", cap: "Architecture and condition move the price as much as any famous name." },
+
+      { k: "h2", t: "What to Check Before Buying a Hillside Home With a Famous Past" },
+      { k: "p", t: "A good story does not fix a bad retaining wall. Run through these checks before you make an offer." },
+      {
+        k: "ul",
+        items: [
+          "**Slope and walls.** Look at the pad, the retaining walls and the drainage. Our [hillside buying guide](/journal/buying-a-hillside-home-in-the-hollywood-hills) lists the warning signs.",
+          "**Fire zone and insurance.** Many hillside addresses fall in a high fire hazard zone, and coverage can be limited or costly. Ask for quotes early.",
+          "**Access and parking.** Narrow roads, steep driveways and limited guest parking affect daily life and resale.",
+          "**Permits and zoning.** Pull the permit history and check the lot on the City's [ZIMAS map](https://zimas.lacity.org). Unpermitted additions are common in the Hills.",
+          "**Historic status.** A designated home can limit remodels, and some qualify for tax relief. Our [Mills Act guide](/journal/mills-act-los-angeles) explains how that works.",
+        ],
+      },
+      { k: "p", t: "For a shorter checklist, read [5 things to know before buying a Hollywood Hills home](/journal/5-things-to-know-before-buying-a-hollywood-hills-home)." },
+      { k: "p", t: "If the Hills feel out of reach, [Los Feliz](/neighborhoods/los-feliz) and [Silver Lake](/neighborhoods/silver-lake) sit just east and share much of the same mid-century stock. Moving from out of state? Our [relocation page](/relocation) explains how remote buying works." },
+
+      { k: "faq" },
+
+      { k: "h2", t: "Your Next Step in the Hills" },
+      { k: "p", t: "Celebrity homes in Hollywood Hills CA are shaped by the same things as any hillside house: the lot, the view, the access and the paperwork. A famous name adds a story. It does not replace a sound foundation." },
+      { k: "p", t: "If you want to see what is available, start with the [Hollywood Hills homes for sale](/neighborhoods/hollywood-hills) or request a [home valuation](/home-valuation). Alexandra can walk you through the hills street by street. Call [(310) 795-1440](tel:+13107951440) or use the [contact page](/contact)." },
+      { k: "p", t: "This article is general information, not legal, tax or insurance advice. Details about celebrity residences change often and come from public sources, so confirm before relying on them. Equal Housing Opportunity." },
+    ],
+    faq: [
+      { q: "Do celebrities usually own or rent in the Hollywood Hills?", a: "Both happen. Many stars lease a hillside house while a role keeps them in town, and others buy and hold for years. Public records show owners but rarely show leases, which is one more reason lists of who lives where are unreliable." },
+      { q: "Does a celebrity owner raise a home's value?", a: "Sometimes, but there is no dependable number. A documented famous owner or architect helps a listing stand out, yet buyers still pay for the lot, view, condition and permits. Compare recent sales of similar hillside homes, or ask for a home valuation." },
+      { q: "How can I find out if a house has famous history?", a: "Start with the City's historic designation records and the property's permit history through LADBS. Ask your agent to review old listing remarks and past sale records, and check whether the home sits in a historic district or carries a Mills Act contract." },
+      { q: "How do I find celebrity-linked homes for sale?", a: "Set up new listing alerts for the Hollywood Hills ZIP codes 90046, 90068 and 90069 so you see homes the day they list. Design press such as Cottages & Gardens often names famous sellers, and an agent can flag quiet or off-market sales before they reach the portals." },
+    ],
+  },
+  {
     slug: "how-to-sell-your-house-in-hollywood-hills",
     title: "How to Sell Your House in Hollywood Hills",
     seoTitle: "How to Sell Your House in Hollywood Hills (2026 Guide)",
