@@ -52,6 +52,74 @@ export type Post = {
 // Newest first. `img` values are stock placeholders pending the real article art.
 export const POSTS: Post[] = [
   {
+    slug: "best-restaurants-in-studio-city",
+    title: "Best Restaurants in Studio City",
+    seoTitle: "Best Restaurants in Studio City: Where Locals Eat (2026)",
+    description:
+      "Looking for the best restaurants in Studio City? See top Thai, sushi and Ventura Blvd picks, plus a look back at The Bellwether.",
+    date: "December 10, 2026",
+    iso: "2026-12-10",
+    tag: "Neighborhoods",
+    excerpt:
+      "Where Studio City locals eat: Thai food on Ventura Boulevard, Asanebo for sushi, Black Market for a casual night, and a look back at The Bellwether.",
+    img: "/journal/thai-noodle-soup-studio-city.jpg",
+    imgAlt: "A bowl of Thai noodle soup on a wooden table",
+    body: [
+      { k: "p", t: "Studio City is easy to love for its dining. Ventura Boulevard packs sushi counters, neighborhood taverns and family-run Thai kitchens into a few miles, and most of it is a short drive from the quieter streets where people actually live. This guide covers the places locals keep returning to, including a look back at The Bellwether, plus where to find the best Thai food in Studio City, CA." },
+
+      { k: "h2", t: "A Neighborhood That Eats Well" },
+      { k: "p", t: "People move to Studio City for the pace of it: tree-lined streets, easy access to the hills and a Boulevard that works as the neighborhood's dining room. If you are still weighing where to live, our guide to the [wealthiest neighborhoods in Los Angeles](/journal/wealthiest-neighborhoods-in-los-angeles) shows how the Valley compares with the rest of the city." },
+      { k: "p", t: "For a reliable casual night out, The Infatuation's Studio City guide points to Black Market, an American gastropub that has been open for more than a decade. For something more special, keep reading." },
+      { k: "h3", t: "Remembering The Bellwether" },
+      { k: "p", t: "No Studio City food story is complete without The Bellwether, so it belongs in this list, with one honest note: it is closed. The owners, Ann-Marie Verdi and Chef Ted Hopson, announced that it had closed permanently at 13251 Ventura Blvd. after five years. It shut during the pandemic and never reopened." },
+      { k: "p", t: "It earned its place in the neighborhood's memory. Hopson and Verdi, both Father's Office alumni, built a menu of creative, shareable dishes around seasonal ingredients. [LA Weekly's review](https://www.laweekly.com/restaurant-review-the-bellwether-is-a-valley-gem-that-other-hoods-should-covet/) called out its french fries, which took three days to make, and a balanced menu that felt priced for a fancier room. Locals still bring it up, and it set a standard for what a Ventura Boulevard neighborhood restaurant could be." },
+      { k: "p", t: "If you loved the Bellwether, the places below carry some of that spirit: chef-driven, personal and rooted in the neighborhood." },
+
+      { k: "h2", t: "Thai Food in Studio City, CA" },
+      { k: "p", t: "For Thai food in Studio City, CA, there are three styles worth knowing: refined sit-down Central Thai, casual Northern Thai noodle shops and small family kitchens." },
+      { k: "p", t: "**Talesai (11744 Ventura Blvd.).** A longtime Valley favorite for polished, sit-down Central Thai cooking. Time Out describes it as the calmer sibling of Night + Market and points to the Hidden Treasures, a dish of shrimp and blue crab in chili coconut sauce. Dinner is the move, and it is a good choice for a date or a quiet family meal." },
+      { k: "p", t: "**Khao Soi Thai (12215 Ventura Blvd. #112).** A casual, family-run spot tucked into Times Square Plaza, known for its namesake Northern Thai curry noodle soup. [Ventura Blvd magazine](https://venturablvd.goldenstate.is/khao-soi-thai-brings-bold-flavors-studio-city/) reports it opened in August 2016. It is a good weeknight option, and it also serves dishes such as stir-fried crab and Issan-style sausage." },
+      { k: "p", t: "**Saoha Khao Soi (3250 Cahuenga Blvd. W.).** A small spot that started as a Wat Thai Food Court vendor and specializes in khao soi, in both stir-fried and soupy versions, according to The Infatuation's LA Thai guide. It sits along Cahuenga Boulevard West, just outside the Ventura Boulevard strip." },
+      { k: "p", t: "Tip: if you have never had khao soi, start with a classic bowl and add an egg or extra noodles. Menus and hours change, so check each restaurant before you go." },
+
+      { k: "h2", t: "More Studio City Picks for a Special Night" },
+      { k: "p", t: "**Asanebo (11941 Ventura Blvd.).** The neighborhood's serious sushi destination. The [MICHELIN Guide](https://guide.michelin.com/en/california/studio-city/restaurant/asanebo) lists it at the top price tier and describes a well-regarded favorite that has been going for more than two decades. It tends to open Tuesday to Sunday evenings, so reserve ahead." },
+      { k: "p", t: "**Black Market.** The easy answer for a casual dinner, per The Infatuation, and one of the neighborhood's more dependable gastropubs." },
+      { k: "h3", t: "Quick Reference" },
+      {
+        k: "table",
+        head: ["Restaurant", "Cuisine", "Address", "Best for"],
+        rows: [
+          ["Talesai", "Central Thai", "11744 Ventura Blvd.", "Sit-down dinner"],
+          ["Khao Soi Thai", "Northern Thai", "12215 Ventura Blvd. #112", "Casual weeknight"],
+          ["Saoha Khao Soi", "Northern Thai", "3250 Cahuenga Blvd. W.", "Khao soi fans"],
+          ["Asanebo", "Japanese, sushi", "11941 Ventura Blvd.", "Celebrations"],
+        ],
+      },
+
+      { k: "h2", t: "Living Near Ventura Boulevard" },
+      { k: "p", t: "A great dinner is often how people first fall for a neighborhood. If that has happened to you, a few next steps can help:" },
+      {
+        k: "ul",
+        items: [
+          "[Start your home search](/home-search) and set alerts for the streets closest to the Boulevard.",
+          "Moving from out of town? Our [relocation guide](/relocation) walks you through the move.",
+          "Weighing the bigger picture? Read what it takes to afford the city in our [cost of living in Los Angeles](/journal/cost-of-living-los-angeles) guide.",
+        ],
+      },
+      { k: "p", t: "Thinking of selling instead? Read [when is the best time to sell a house in Los Angeles](/journal/best-time-to-sell-a-house-in-los-angeles), or get a free [home valuation](/home-valuation). We start with numbers before opinions, so you will know where you stand." },
+
+      { k: "h2", t: "Thinking About Calling Studio City Home?" },
+      { k: "p", t: "Alexandra Kerr helps buyers and sellers across Los Angeles, from the Valley to the Hollywood Hills. [Meet Alexandra](/about), [contact her](/contact) or call (310) 795-1440 to start with a free conversation about your goals and timing." },
+    ],
+    faq: [
+      { q: "What is the best Thai food in Studio City, CA?", a: "It depends on the night. Talesai suits a sit-down dinner, Khao Soi Thai is the casual weeknight choice and Saoha Khao Soi is for khao soi fans." },
+      { q: "Is The Bellwether still open?", a: "No. The restaurant closed permanently at 13251 Ventura Blvd. after five years, and it never reopened after the pandemic shutdown." },
+      { q: "Where do locals go for sushi?", a: "Asanebo, on Ventura Boulevard, is the neighborhood's best-known sushi destination and holds a place in the MICHELIN Guide." },
+      { q: "Do I need reservations?", a: "For Asanebo and weekend dinners, yes. For casual spots, it is usually easy to walk in on a weeknight, but call ahead." },
+    ],
+  },
+  {
     slug: "sunset-strip-guide-map-homes",
     title: "Where Is Sunset Strip? Map, Boundaries and Nearby Homes",
     seoTitle: "Where Is Sunset Strip? Map, Boundaries and Nearby Homes",
