@@ -60,7 +60,7 @@ function inline(t: string): ReactNode[] {
     if (href.startsWith("/")) return <Link key={i} href={href}>{text}</Link>;
     const external = href.startsWith("http");
     return (
-      <a key={i} href={href} {...(external ? { target: "_blank", rel: "noopener" } : {})}>
+      <a key={i} href={href} {...(external ? { target: "_blank", rel: "nofollow noopener noreferrer" } : {})}>
         {text}
       </a>
     );
