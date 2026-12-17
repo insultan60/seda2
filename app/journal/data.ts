@@ -52,6 +52,912 @@ export type Post = {
 // Newest first. `img` values are stock placeholders pending the real article art.
 export const POSTS: Post[] = [
   {
+    "slug": "hollywood-hills-california-east-vs-west",
+    "title": "Hollywood Hills, California: East vs West, Canyons and Map",
+    "seoTitle": "Hollywood Hills, California: East vs West, Canyons & Map",
+    "description": "Where is the Hollywood Hills, California? See how East and West differ, where each canyon sits, and what to know before you buy.",
+    "date": "December 17, 2026",
+    "iso": "2026-12-17",
+    "tag": "Buying",
+    "excerpt": "Where is the Hollywood Hills, California? The boundaries, the two ways to draw the East and West line, a canyon-by-canyon guide and what hillside living involves.",
+    "img": "/journal/hollywood-hills-east-west-map.png",
+    "imgAlt": "Schematic map of the Hollywood Hills, West and East, not to scale",
+    "body": [
+      {
+        "k": "p",
+        "t": "The Hollywood Hills, California, is a hillside neighborhood in central Los Angeles. It sits on the southern slope of the Santa Monica Mountains, above Hollywood and the Sunset Strip. It is not the Hollywood Hills of Florida. A [Wikipedia disambiguation page](https://en.wikipedia.org/wiki/Hollywood_Hills_(disambiguation)) lists a high school in Hollywood, Florida, among the other places that share the name."
+      },
+      {
+        "k": "p",
+        "t": "Ask five people where the Hollywood Hills begin and end, and you may get five answers. The area has no official borders, and \"East\" and \"West\" are real-estate shorthand rather than city labels. That is why this guide starts with a map."
+      },
+      {
+        "k": "p",
+        "t": "Below, you'll find the boundaries, the two common ways to draw the East and West line, a canyon-by-canyon guide, and what hillside living involves day to day. It is written for buyers, relocating renters and anyone who wants to understand the area before they visit."
+      },
+      {
+        "k": "p",
+        "t": "By Alexandra Kerr, Los Angeles REALTOR® and Estates Director at Compass (DRE# 01911486). Facts checked against the sources linked in this post in December 2026."
+      },
+      {
+        "k": "h2",
+        "t": "Where Is the Hollywood Hills, California?"
+      },
+      {
+        "k": "p",
+        "t": "The Hollywood Hills run along the southern edge of the Santa Monica Mountains, in the heart of Los Angeles. [Wikipedia](https://en.wikipedia.org/wiki/Hollywood_Hills) describes the neighborhood as straddling the Cahuenga Pass and bisected by US 101, which runs southeast to northwest. Its listed elevation is 1,260 feet."
+      },
+      {
+        "k": "p",
+        "t": "The edges, as Wikipedia states them:"
+      },
+      {
+        "k": "ul",
+        "items": [
+          "**North:** the Los Angeles city line, beside Studio City, Universal City and Burbank, plus Griffith Park",
+          "**East:** a fire road through Griffith Park, continuing on Western Avenue",
+          "**South:** Franklin Avenue, with Hollywood below it",
+          "**West:** an irregular line that includes Outpost Drive, where Hollywood Hills West begins"
+        ]
+      },
+      {
+        "k": "p",
+        "t": "City government names even more areas. The [LA Council District 4 neighborhoods page](https://cd4.lacity.gov/?p=344) lists Hollywood Hills areas such as Laurel Canyon, Mt. Olympus, Hollywood Dell, Beachwood Canyon, Bronson Canyon, Hollywood Knolls, Lake Hollywood Estates, Nichols Canyon and Lakeridge Estates."
+      },
+      {
+        "k": "h3",
+        "t": "ZIP codes"
+      },
+      {
+        "k": "p",
+        "t": "Most of the area falls in three ZIP codes: 90046, 90068 and 90069, according to [Ruby Home](https://www.rubyhome.com/hollywood-hills/). ZIP codes cross neighborhood lines, so treat them as a rough guide. Our [Hollywood Hills neighborhood page](/neighborhoods/hollywood-hills) covers the codes and recent sales in more detail."
+      },
+      {
+        "k": "img",
+        "src": "/journal/hollywood-hills-east-west-map.png",
+        "alt": "Schematic map of the Hollywood Hills, West and East, not to scale",
+        "cap": "West and East meet at the Cahuenga Pass, where US 101 cuts through the hills. Not to scale."
+      },
+      {
+        "k": "p",
+        "t": "West and East meet at the Cahuenga Pass, where US 101 cuts through the hills. The highlighted areas sit in the middle band, where the two common definitions disagree about which side they belong to."
+      },
+      {
+        "k": "h2",
+        "t": "Hollywood Hills East vs West"
+      },
+      {
+        "k": "p",
+        "t": "There are two common ways to split the Hollywood Hills, and they disagree about a middle band of neighborhoods. Knowing which one an agent, listing or website is using saves a lot of confusion."
+      },
+      {
+        "k": "h3",
+        "t": "Definition 1: the real-estate split at the Cahuenga Pass"
+      },
+      {
+        "k": "p",
+        "t": "Most brokerage guides divide the area at the Cahuenga Pass, where US 101 cuts through the hills. [Ruby Home](https://www.rubyhome.com/blog/living-in-hollywood-hills/) uses this split. West of the pass sit the Sunset Strip hillsides, the Bird Streets, Laurel Canyon and Outpost Estates. East of it sit Beachwood Canyon, The Oaks and the Lake Hollywood area."
+      },
+      {
+        "k": "p",
+        "t": "We use this definition in the rest of this guide because it matches how buyers search."
+      },
+      {
+        "k": "h3",
+        "t": "Definition 2: the Wikipedia split at Outpost Drive"
+      },
+      {
+        "k": "p",
+        "t": "[Wikipedia](https://en.wikipedia.org/wiki/Hollywood_Hills_West) treats Hollywood Hills West as a separate neighborhood. It runs from Outpost Drive on the east to the Beverly Hills line on the west, with Mulholland Drive as its north edge. It includes Crescent Heights, Laurel Canyon, Lookout Mountain, Mount Olympus, Sunset Plaza and Nichols Canyon."
+      },
+      {
+        "k": "p",
+        "t": "Under that definition, Hollywood Heights, Whitley Heights and Outpost Estates are listed with the main Hollywood Hills. Ruby Home files all three on the west side. If a listing says \"Hollywood Hills West\" and the street is near Outpost Drive, ask which definition it uses."
+      },
+      {
+        "k": "h3",
+        "t": "East vs West at a glance"
+      },
+      {
+        "k": "table",
+        "head": [
+          "",
+          "Hollywood Hills East",
+          "Hollywood Hills West"
+        ],
+        "rows": [
+          [
+            "Where",
+            "East of the Cahuenga Pass and US 101",
+            "West of the pass, up to the Beverly Hills line"
+          ],
+          [
+            "Neighborhoods",
+            "Beachwood Canyon, Hollywoodland, Hollywood Dell, Hollywood Knolls, Lake Hollywood, The Oaks",
+            "Laurel Canyon, Nichols Canyon, Mount Olympus, Bird Streets, Doheny Estates, Sunset Plaza, Outpost Estates"
+          ],
+          [
+            "Nearby areas",
+            "Los Feliz, Franklin Village, Griffith Park",
+            "Sunset Strip, West Hollywood, Beverly Hills"
+          ],
+          [
+            "Landmarks",
+            "Hollywood Sign, Lake Hollywood Reservoir, Griffith Park",
+            "Sunset Strip, Mulholland Drive, Runyon Canyon"
+          ],
+          [
+            "Typical feel",
+            "Closer to Los Feliz and Franklin Village, and generally more intimate",
+            "Closer to the Sunset Strip and West Hollywood, and generally more glamorous"
+          ]
+        ]
+      },
+      {
+        "k": "p",
+        "t": "Neighborhood lists follow [Ruby Home](https://www.rubyhome.com/hollywood-hills/). The \"typical feel\" row is a broad generalization from [local agent descriptions](https://debbiepisaro.squarespace.com/the-hollywood-hills), and individual streets vary a lot. Our [neighborhood page](/neighborhoods/hollywood-hills) notes the two sides also differ in lot size, road width and buyer expectations."
+      },
+      {
+        "k": "h2",
+        "t": "Hollywood Hills Canyons and Neighborhoods"
+      },
+      {
+        "k": "p",
+        "t": "The Hollywood Hills is really a collection of canyons and ridge-top enclaves, each with its own road, history and feel. This table shows where each one sits. The notes below cover what makes each different."
+      },
+      {
+        "k": "table",
+        "head": [
+          "Canyon or area",
+          "Side",
+          "Main road",
+          "Know this"
+        ],
+        "rows": [
+          [
+            "Laurel Canyon",
+            "West",
+            "Laurel Canyon Blvd",
+            "Main route between West Hollywood and the San Fernando Valley"
+          ],
+          [
+            "Mount Olympus",
+            "West",
+            "Willow Glen Rd, Nichols Canyon Rd",
+            "Planned single-family community from 1969"
+          ],
+          [
+            "Nichols Canyon",
+            "West",
+            "Nichols Canyon Rd",
+            "Narrow, winding road between Laurel and Runyon canyons"
+          ],
+          [
+            "Bird Streets and Doheny Estates",
+            "West",
+            "Streets above Sunset Blvd",
+            "Hillside enclaves above the Sunset Strip"
+          ],
+          [
+            "Outpost Estates",
+            "Middle band",
+            "Outpost Dr",
+            "Sits just east of Runyon Canyon Park"
+          ],
+          [
+            "Hollywood Heights",
+            "Middle band",
+            "Highland Ave, Outpost Dr, Franklin Ave",
+            "Near the Hollywood Bowl"
+          ],
+          [
+            "Beachwood Canyon and Hollywoodland",
+            "East",
+            "Beachwood Dr",
+            "Below the Hollywood Sign"
+          ],
+          [
+            "Lake Hollywood and The Oaks",
+            "East",
+            "Canyon Lake Dr",
+            "Next to the reservoir and Griffith Park"
+          ]
+        ]
+      },
+      {
+        "k": "h3",
+        "t": "Laurel Canyon"
+      },
+      {
+        "k": "p",
+        "t": "[Laurel Canyon](https://www.rubyhome.com/hollywood-hills/laurel-canyon/) is both a canyon and a neighborhood, and it \"bookends\" the Sunset Strip on its east side, according to Ruby Home. Development began with mountain resorts and hunting lodges on subdivided lots. Laurel Canyon Boulevard is its central road, and it doubles as a commuter route over the hills. [Wikipedia](https://en.wikipedia.org/wiki/Laurel_Canyon,_Los_Angeles) covers the canyon's music history in depth."
+      },
+      {
+        "k": "h3",
+        "t": "Nichols Canyon"
+      },
+      {
+        "k": "p",
+        "t": "Nichols Canyon runs from Hollywood Boulevard north to Mulholland Drive, between Laurel Canyon and Runyon Canyon, per [Wikipedia](https://en.wikipedia.org/wiki/Nichols_Canyon). Ruby Home describes [Nichols Canyon](https://www.rubyhome.com/hollywood-hills/nichols-canyon/) as surprisingly rustic, with a narrow, winding main road that feels like a country lane. It is a canyon with less housing development than its neighbors, and fire roads connect it to Runyon Canyon."
+      },
+      {
+        "k": "p",
+        "t": "[Runyon Canyon Park](https://recreation.parks.lacity.gov/park/runyon-canyon) is a 160-acre city park at 2000 N. Fuller Ave. It is open daily from sunrise to sunset. Check the city's page for trail closures before you go."
+      },
+      {
+        "k": "h3",
+        "t": "Beachwood Canyon and Hollywoodland"
+      },
+      {
+        "k": "p",
+        "t": "Beachwood Canyon sits in the northern part of Hollywood, below the Hollywood Sign. [Wikipedia](https://en.wikipedia.org/wiki/Beachwood_Canyon,_Los_Angeles) says it was first developed in the 1920s. Ruby Home says upper Beachwood Canyon is also called Hollywoodland, an original Hills neighborhood from 1923, while lower Beachwood is mostly apartment buildings with residential side streets climbing into the hills."
+      },
+      {
+        "k": "p",
+        "t": "The Sign itself stands on the southern slope of Mount Lee in Griffith Park, per [Wikipedia's Mount Lee page](https://en.wikipedia.org/wiki/Mount_Lee). Visitors crowd the canyon's narrow streets. A [Time Out canyon guide](https://www.timeout.com/los-angeles/things-to-do/canyon-communities) from 2019 notes weekend parking limits on Beachwood Drive and a lack of sidewalks, so check current signs before you drive up."
+      },
+      {
+        "k": "h3",
+        "t": "Outpost Estates and Hollywood Heights"
+      },
+      {
+        "k": "p",
+        "t": "Outpost Estates is a canyon neighborhood directly east of Runyon Canyon Park, centered on Outpost Drive, according to a [local brokerage profile](https://mark-mintz.squarespace.com/hollywood-hills-real-estate-homes-for-sale). That same profile bounds Hollywood Heights by Highland Avenue, Outpost Drive, Franklin Avenue and the Hollywood Bowl. These two areas fall in the middle band where the East/West definitions disagree."
+      },
+      {
+        "k": "h3",
+        "t": "Mount Olympus, Bird Streets and Doheny Estates"
+      },
+      {
+        "k": "p",
+        "t": "Mount Olympus is a community of single-family homes founded in 1969 by developer Russ Vincent, bounded by Hollywood Boulevard, Laurel Canyon Boulevard, Willow Glen Road and Nichols Canyon Road, per the same [brokerage profile](https://mark-mintz.squarespace.com/hollywood-hills-real-estate-homes-for-sale). Closer to the Strip, [Ruby Home](https://www.rubyhome.com/blog/living-in-hollywood-hills/) places the Bird Streets and the smaller, more exclusive Doheny Estates subdivision above Sunset Boulevard. For hotels, restaurants and nightlife at the foot of these hills, see our guide to the [Sunset Strip](/journal/sunset-strip-guide-map-homes) and our Sunset Strip hotels, restaurants and bars post."
+      },
+      {
+        "k": "h3",
+        "t": "Lake Hollywood and The Oaks"
+      },
+      {
+        "k": "p",
+        "t": "The eastern hills wrap around the Hollywood Reservoir and Lake Hollywood Park, with The Oaks along the northern edge near Griffith Park, per Ruby Home. [Lake Hollywood Park](https://www.aaa.com/tripcanvas/attraction/lake-hollywood-park-VA100266) at 3160 Canyon Lake Dr. is a popular viewpoint for the Hollywood Sign, but street parking is limited and the park is open sunrise to sunset."
+      },
+      {
+        "k": "h2",
+        "t": "Homes and Architecture in the Hollywood Hills"
+      },
+      {
+        "k": "p",
+        "t": "You will find almost every Southern California style here, often on one street. [Ruby Home](https://www.rubyhome.com/blog/living-in-hollywood-hills/) lists Spanish Colonial Revival, Mediterranean, California Modern, bungalow, French Normandy, Tudor Revival and Case Study houses. Our own [neighborhood page](/neighborhoods/hollywood-hills) adds mid-century glass houses, contemporary builds and older cottages."
+      },
+      {
+        "k": "p",
+        "t": "The land shapes the house. Homes here step down slopes, sit on cut pads or rest on tall supports. That affects views, yard space, access and what an inspection needs to cover. Our [guide to buying a hillside home](/journal/buying-a-hillside-home-in-the-hollywood-hills) walks through retaining walls, drainage, foundations, fire zones and insurance, and [5 things to know before buying a Hollywood Hills home](/journal/5-things-to-know-before-buying-a-hollywood-hills-home) adds insurance, costs and remodel rules."
+      },
+      {
+        "k": "p",
+        "t": "A few styles and settings deserve a closer look:"
+      },
+      {
+        "k": "ul",
+        "items": [
+          "**Mid-century modern.** Glass walls and indoor-outdoor living suit the views. Read our [mid-century modern homes guide](/journal/mid-century-modern-homes-los-angeles) before you tour one.",
+          "**Historic districts.** Whitley Heights is a historic preservation zone, which [limits how far a home can be remodeled](https://www.hollywoodestates.com/neighborhoods/hollywood-hills). Ask what applies before you plan a renovation. If a home carries a historic designation, our [Mills Act guide](/journal/mills-act-los-angeles) explains a property tax program for qualifying properties.",
+          "**Celebrity and landmark homes.** Some streets are known for famous owners. Our [celebrity homes in the Hollywood Hills](/journal/celebrity-homes-in-hollywood-hills) post covers a few."
+        ]
+      },
+      {
+        "k": "h2",
+        "t": "Pros and Cons of Living in the Hollywood Hills"
+      },
+      {
+        "k": "p",
+        "t": "The Hills reward people who want views, privacy and nature close to the city. They cost more in effort than a flat-lot neighborhood does. Here is the trade-off in plain terms."
+      },
+      {
+        "k": "h3",
+        "t": "What people love"
+      },
+      {
+        "k": "ul",
+        "items": [
+          "**Views and privacy.** Houses sit above the city, and landscaping tends to be lush and hedged-in, per [Ruby Home](https://www.rubyhome.com/blog/living-in-hollywood-hills/).",
+          "**Nature on your doorstep.** Runyon Canyon, Griffith Park and the Lake Hollywood reservoir trails are minutes away. Wikipedia's [Mount Lee page](https://en.wikipedia.org/wiki/Mount_Lee) notes that coyotes, rattlesnakes and mountain lions live around Griffith Park.",
+          "**Central location.** Hollywood, the Sunset Strip and Los Feliz are a short drive away."
+        ]
+      },
+      {
+        "k": "h3",
+        "t": "What to plan for"
+      },
+      {
+        "k": "ul",
+        "items": [
+          "**You will drive.** [Homes.com](https://www.homes.com/local-guide/los-angeles-ca/hollywood-hills-neighborhood) cites Local Logic scores of 20 out of 100 for walkability and for transit in ZIP 90068, and says most residents rely on cars.",
+          "**Narrow roads and tight parking.** Canyon roads are steep and winding. Ask where guests and delivery drivers park.",
+          "**Ground movement.** Hillside homes need a close look at slopes, retaining walls and drainage.",
+          "**Wildfire.** The LAFD says its [Very High Fire Hazard Severity Zone](https://lafd.org/fire-prevention/brush/fire-zone/fire-zone-history) covers most of the hilly and mountainous parts of the city of Los Angeles. State maps released in 2025 expanded very-high-hazard land in Los Angeles County by more than 30% since 2011, according to [LAist](https://laist.com/news/climate-environment/more-la-county-land-has-very-high-fire-hazard-severity-under-new-state-maps)."
+        ]
+      },
+      {
+        "k": "p",
+        "t": "If a home is in a fire zone, ask about brush clearance rules and get insurance quotes before you write an offer. Our hillside guide has a section on [fire zones, brush clearance and insurance](/journal/buying-a-hillside-home-in-the-hollywood-hills). Check any specific address on the LAFD or CAL FIRE map rather than relying on a neighborhood label."
+      },
+      {
+        "k": "h2",
+        "t": "Hollywood Hills Home Prices: A Snapshot"
+      },
+      {
+        "k": "p",
+        "t": "Published figures vary widely because each source draws the area differently. Treat any single number as a starting point. The table shows what three sources reported when we checked in December 2026."
+      },
+      {
+        "k": "table",
+        "head": [
+          "Source",
+          "Area measured",
+          "Figure"
+        ],
+        "rows": [
+          [
+            "[Homes.com](https://www.homes.com/local-guide/los-angeles-ca/hollywood-hills-neighborhood)",
+            "ZIP 90068",
+            "Median sale price \\$1,775,000, up 4% year over year. Median single-family sale \\$2,100,000."
+          ],
+          [
+            "[NeighborhoodScout](https://www.neighborhoodscout.com/ca/los-angeles/hollywood-hills-west)",
+            "Hollywood Hills West",
+            "Median real estate price \\$2,980,724"
+          ],
+          [
+            "[NeighborhoodScout](https://locationinc.neighborhoodscout.com/ca/los-angeles/hollywood-hills)",
+            "Hollywood Hills overall",
+            "Median real estate price \\$2,368,182"
+          ],
+          [
+            "[Our neighborhood page](/neighborhoods/hollywood-hills)",
+            "Five recent Alexandra Kerr sales",
+            "\\$1,735,000 to \\$3,130,000"
+          ]
+        ]
+      },
+      {
+        "k": "p",
+        "t": "Homes.com's text says homes generally sell for \\$1.5 million to \\$4 million, with luxury estates above \\$5 million. For renters, NeighborhoodScout reports an average rent of [\\$2,826 in Hollywood Hills East](https://www.neighborhoodscout.com/ca/los-angeles/hollywood-hills-east) and \\$4,349 in Hollywood Hills West."
+      },
+      {
+        "k": "p",
+        "t": "These figures come from different methods and dates, so don't compare them line by line. Price per home depends on the lot, the pad, the views and the street far more than on the East or West label. For a current number on a specific street, use our [home valuation tool](/home-valuation) or [ask Alexandra](/contact) for recent MLS comparables."
+      },
+      {
+        "k": "h2",
+        "t": "Which Side of the Hollywood Hills Fits You?"
+      },
+      {
+        "k": "p",
+        "t": "Pick the side by how you spend your week, then walk the streets. Two houses a mile apart can feel like different neighborhoods."
+      },
+      {
+        "k": "p",
+        "t": "**Look west if you want:**"
+      },
+      {
+        "k": "ul",
+        "items": [
+          "Quick access to the [Sunset Strip](/neighborhoods/sunset-strip), West Hollywood and Beverly Hills",
+          "A canyon road that doubles as a route toward the San Fernando Valley, as Laurel Canyon Boulevard does",
+          "Hillside enclaves above the Strip, such as the Bird Streets or Doheny Estates"
+        ]
+      },
+      {
+        "k": "p",
+        "t": "**Look east if you want:**"
+      },
+      {
+        "k": "ul",
+        "items": [
+          "A shorter trip to [Los Feliz](/neighborhoods/los-feliz), Franklin Village and Griffith Park",
+          "Beachwood Canyon's village setting below the Hollywood Sign",
+          "Trails and the reservoir close to home"
+        ]
+      },
+      {
+        "k": "p",
+        "t": "**Look in the middle band if you want** a Runyon Canyon address near Hollywood, but check which definition a listing uses."
+      },
+      {
+        "k": "p",
+        "t": "If price is the main question, our post on the [wealthiest neighborhoods in Los Angeles](/journal/wealthiest-neighborhoods-in-los-angeles) puts the Hills in context. If you are comparing the Hills with other cities or states, see our [relocation services](/relocation)."
+      },
+      {
+        "k": "faq"
+      },
+      {
+        "k": "h2",
+        "t": "Talk to Alexandra About Buying in the Hollywood Hills"
+      },
+      {
+        "k": "p",
+        "t": "The right canyon depends on how you live, not only on the East or West label. Alexandra Kerr, a Los Angeles REALTOR® and Estates Director at Compass, helps buyers and sellers across the Hills. She can walk you through specific streets, hillside risks and how each side is trading."
+      },
+      {
+        "k": "ul",
+        "items": [
+          "Browse listings with our [home search](/home-search), or read our [Hollywood Hills real estate page](/neighborhoods/hollywood-hills) for recent sales and ZIP codes.",
+          "Thinking of selling? Read [how to sell your house in the Hollywood Hills](/journal/how-to-sell-your-house-in-hollywood-hills) or request a [home valuation](/home-valuation).",
+          "Learn more [about Alexandra](/about), or [contact her](/contact) or call (310) 795-1440."
+        ]
+      },
+      {
+        "k": "p",
+        "t": "Alexandra Kerr, DRE# 01911486, Compass. This guide is general information, not legal, tax, insurance or financial advice. Boundaries, prices, trail access and fire-zone maps change, so confirm details with the sources linked above and with a licensed professional before you decide."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the difference between Hollywood Hills East and West?",
+        "a": "Most brokerage guides split the Hills at the Cahuenga Pass and US 101. East has Beachwood Canyon, Hollywoodland and the Lake Hollywood area. West has Laurel Canyon, Nichols Canyon and the hillsides above the Sunset Strip. Wikipedia instead draws the western neighborhood's edge at Outpost Drive, so ask which definition a listing uses."
+      },
+      {
+        "q": "Which canyons are in the Hollywood Hills?",
+        "a": "The main ones are Laurel Canyon, Nichols Canyon and Beachwood Canyon. Runyon Canyon, Bronson Canyon and the enclaves of Outpost Estates, Mount Olympus and Lake Hollywood Estates are also part of the area. The [LA Council District 4 neighborhoods page](https://cd4.lacity.gov/?p=344) lists most of them."
+      },
+      {
+        "q": "Where is the Hollywood Sign, and can you get close to it?",
+        "a": "The sign stands on the southern slope of Mount Lee in Griffith Park, above Beachwood Canyon. It sits behind a tall perimeter fence with no direct access, according to [MapQuest](https://mapquest.com/us/california/hollywood-sign-303763406). [Lake Hollywood Park](https://www.aaa.com/tripcanvas/attraction/lake-hollywood-park-VA100266) is a popular viewpoint. Trail access has changed over the years, so check current Griffith Park and city notices before you go."
+      },
+      {
+        "q": "Is Runyon Canyon in the Hollywood Hills?",
+        "a": "Yes. [Runyon Canyon Park](https://recreation.parks.lacity.gov/park/runyon-canyon) is a 160-acre city park in the hills above Hollywood, with its main entrance at the end of Fuller Avenue. It borders the Nichols Canyon and Outpost Estates area. It is open sunrise to sunset."
+      },
+      {
+        "q": "How do I check if a Hollywood Hills home is in a fire zone?",
+        "a": "Use the [LAFD fire zone page](https://lafd.org/fire-prevention/brush/fire-zone/fire-zone-history), which points to its Fire Zone Map for address checks. The LAFD says the Very High Fire Hazard Severity Zone covers most of the city's hilly and mountainous areas, so assume a hillside address is in it until the map says otherwise. Ask your insurance broker for a quote before you make an offer."
+      }
+    ]
+  },
+  {
+    "slug": "sunset-strip-hotels-restaurants-bars",
+    "title": "Sunset Strip Hotels, Restaurants and Bars: A Local's Guide (2026)",
+    "seoTitle": "Hotels Near Sunset Strip: Where to Stay, Eat & Drink",
+    "description": "Compare hotels near Sunset Strip by block and style, plus the best restaurants and bars, with addresses and parking tips. Updated December 2026.",
+    "date": "December 17, 2026",
+    "iso": "2026-12-17",
+    "tag": "Buying",
+    "excerpt": "Where to stay, eat and go out on the Sunset Strip, with addresses, parking tips, the hotel renames to know and a few honest trade-offs.",
+    "body": [
+      {
+        "k": "p",
+        "t": "Looking for hotels near Sunset Strip? You have more choice than ever, and more renames to keep track of. The Strip is a stretch of Sunset Boulevard in West Hollywood with historic hotels, music clubs, comedy rooms and some of the city's best-known restaurants. This guide covers where to stay, where to eat and where to go out, with addresses, practical tips and a few honest trade-offs."
+      },
+      {
+        "k": "p",
+        "t": "It is written for visitors, for buyers house hunting in the Hollywood Hills, and for anyone relocating to Los Angeles. If you are new to the area, our guide to [the Sunset Strip neighborhood](/neighborhoods/sunset-strip) shows how it connects to the homes above it."
+      },
+      {
+        "k": "h2",
+        "t": "Where Is the Sunset Strip and How Do You Get Around It?"
+      },
+      {
+        "k": "p",
+        "t": "The Sunset Strip is a stretch of Sunset Boulevard of about 1.5 to 1.6 miles in West Hollywood. [Visit West Hollywood](https://www.visitwesthollywood.com/sunset-strip) puts the east end at Crescent Heights Boulevard and the west end at the Beverly Hills line, near Phyllis Street. Some local definitions stop at Doheny Drive instead. Either way, every hotel and venue in this guide sits within a few minutes of that stretch."
+      },
+      {
+        "k": "p",
+        "t": "If you need the exact boundaries and a map, read our guide to [where the Sunset Strip is](/journal/sunset-strip-guide-map-homes). This post covers where to stay, eat and drink once you are there."
+      },
+      {
+        "k": "h3",
+        "t": "Walkability, Parking and Valet"
+      },
+      {
+        "k": "p",
+        "t": "The Strip is walkable in short sections. You can easily walk between the hotels, clubs and restaurants that cluster in the middle of the Strip, around the 8400 and 8500 blocks. Walking the whole length is a different story, because Sunset Boulevard climbs and curves."
+      },
+      {
+        "k": "p",
+        "t": "Parking is the real cost. Plan around these points:"
+      },
+      {
+        "k": "ul",
+        "items": [
+          "**Street parking:** Metered spaces take cards, or you can pay by text to 77447, according to Visit West Hollywood. The city's meters do not use QR codes.",
+          "**Hotel parking:** [Time Out](https://www.timeout.com/los-angeles/hotels/west-hollywood-hotels) notes that none of its picks for West Hollywood hotels offer free parking. Expect valet or a paid garage.",
+          "**Valet rates change:** The Michelin Guide listed Chateau Marmont's valet at \\$65 a night. Confirm the current rate with the hotel before you book.",
+          "**Venues:** Many restaurants and clubs offer valet or point you to a nearby garage. Ask when you reserve."
+        ]
+      },
+      {
+        "k": "h3",
+        "t": "Traffic and Timing"
+      },
+      {
+        "k": "p",
+        "t": "Traffic on Sunset Boulevard slows on weekend evenings and on show nights. If you are staying on the Strip, walk or take a rideshare to dinner and leave the car at the hotel. Fodor's lists traffic congestion, noise and expensive parking as the drawbacks of staying at the Sunset Marquis, and they apply to much of the Strip."
+      },
+      {
+        "k": "p",
+        "t": "A weeknight visit is quieter. Some venues are closed on certain days, so check hours before you plan an evening around one place."
+      },
+      {
+        "k": "h2",
+        "t": "Best Hotels Near Sunset Strip"
+      },
+      {
+        "k": "p",
+        "t": "The best hotels near Sunset Strip fall into four groups: Old Hollywood landmarks, rock-and-roll hotels, newer luxury properties with rooftops, and smaller or better-value stays. Pick by the kind of trip you want, then by the block. The Strip runs east to west, and the addresses below run the same way."
+      },
+      {
+        "k": "p",
+        "t": "A quick note on names. Several Strip hotels have changed brand in the past two years, and many guides still use the old ones. The former Pendry West Hollywood is now [The Sun Rose West Hollywood](https://www.hotelmanagement.net/conversions/pendry-west-hollywood-rebrands-sun-rose-west-hollywood). The former Mondrian Los Angeles is now [The Valorian Los Angeles, Curio Collection by Hilton](https://stories.hilton.com/releases/a-sunset-strip-icon-reemerges-as-the-valorian-los-angeles-curio-collection-by-hilton). The former Jeremy is now 1 Hotel West Hollywood. Search for the new names when you book."
+      },
+      {
+        "k": "h3",
+        "t": "Old Hollywood Classics"
+      },
+      {
+        "k": "p",
+        "t": "**Chateau Marmont, 8221 Sunset Blvd.** The hotel opened in 1929 and sits at the eastern end of the Strip, up a short drive off Sunset. It has 63 rooms, suites, cottages and bungalows, and the [Michelin Guide](https://guide.michelin.com/en/hotels-stays/los-angeles-area/chateau-marmont-18?) gives it two Keys. It suits travelers who want history and privacy over a scene. Valet is the only practical parking."
+      },
+      {
+        "k": "p",
+        "t": "**Sunset Tower Hotel, 8358 Sunset Blvd.** This Art Deco tower has 81 rooms, a pool terrace and the Tower Bar, which is open to non-guests. It is the easiest classic stay to combine with an evening on the Strip, since The Comedy Store and several other hotels are a short walk away."
+      },
+      {
+        "k": "h3",
+        "t": "Rock-and-Roll Hotels"
+      },
+      {
+        "k": "p",
+        "t": "**Sunset Marquis Hotel & Villas, 1200 Alta Loma Rd.** The hotel sits one block off Sunset on a quiet cul-de-sac. It has 152 rooms, split between 100 suites and 52 villas across about three and a half acres of gardens. It also houses the Morrison Hotel Gallery and Bar 1200. It is the best choice if you want to be steps from the Strip without hearing it."
+      },
+      {
+        "k": "p",
+        "t": "**Andaz West Hollywood, 8401 Sunset Blvd.** Known for years as the \"Riot House,\" it has about 240 rooms and a rooftop pool. It sits in the middle of the Strip, next to The Comedy Store."
+      },
+      {
+        "k": "p",
+        "t": "**Hotel Ziggy, 8462 Sunset Blvd.** This 108-room hotel has a saltwater pool, a pizza restaurant called B-Side and a live music venue called Backbeat. It is the most casual of the Strip's design hotels, and it suits a music-focused trip."
+      },
+      {
+        "k": "h3",
+        "t": "New Luxury and Rooftops"
+      },
+      {
+        "k": "p",
+        "t": "**The West Hollywood EDITION, 9040 Sunset Blvd.** The EDITION sits at Sunset and Doheny, at the west end of the Strip, near the Beverly Hills line. Its restaurant, Ardor, is Michelin-recognized. The Roof is the rooftop bar, and a nightclub called Sunset opens on weekends."
+      },
+      {
+        "k": "p",
+        "t": "**The Sun Rose West Hollywood, 8430 Sunset Blvd.** The 149-room hotel takes up a full block and has a rooftop pool and a 100-seat live music venue. It stands on the site of the original House of Blues."
+      },
+      {
+        "k": "p",
+        "t": "**1 Hotel West Hollywood, 8490 Sunset Blvd.** This 285-room hotel puts sustainability first and sits at the foot of the Hollywood Hills. Its rooftop bar and Californian restaurant make it a calmer luxury choice."
+      },
+      {
+        "k": "p",
+        "t": "**The Valorian Los Angeles, 8440 Sunset Blvd.** The rebranded hotel keeps the Mondrian's rooftop pool and views, with a new rooftop bar called White Rabbit Sky Lounge."
+      },
+      {
+        "k": "h3",
+        "t": "Boutique and Better-Value Stays"
+      },
+      {
+        "k": "p",
+        "t": "**Best Western Plus Sunset Plaza Hotel, 8400 Sunset Blvd.** It is one of the more affordable options on the Strip, within walking distance of the clubs and about ten minutes from the Sunset Plaza boutiques."
+      },
+      {
+        "k": "p",
+        "t": "**Montrose West Hollywood.** This all-suite hotel sits just above Sunset Boulevard in a residential pocket. It feels quiet while staying close to the Strip."
+      },
+      {
+        "k": "h3",
+        "t": "Which Hotel Fits Which Trip?"
+      },
+      {
+        "k": "table",
+        "head": [
+          "If you want...",
+          "Consider"
+        ],
+        "rows": [
+          [
+            "History and privacy",
+            "Chateau Marmont, Sunset Tower"
+          ],
+          [
+            "To stay off the main road",
+            "Sunset Marquis, Montrose"
+          ],
+          [
+            "Live music and a pool party",
+            "Hotel Ziggy, The Sun Rose"
+          ],
+          [
+            "Rooftop views and cocktails",
+            "The EDITION, Andaz, The Valorian"
+          ],
+          [
+            "Quiet luxury and wellness",
+            "1 Hotel West Hollywood"
+          ],
+          [
+            "Lower rates close to the Strip",
+            "Best Western Plus Sunset Plaza"
+          ]
+        ]
+      },
+      {
+        "k": "p",
+        "t": "Rates change by season and event. Check each hotel's own site before you book, and ask about valet and the daily resort or worker-protection fees, which many Los Angeles hotels add to the room rate."
+      },
+      {
+        "k": "h2",
+        "t": "Best Restaurants on the Sunset Strip"
+      },
+      {
+        "k": "p",
+        "t": "The Strip's dining scene splits into three kinds of meals: hotel restaurants worth booking, a few independent standouts, and late-night classics. Prices and hours change often here, so confirm days and reservations before you go."
+      },
+      {
+        "k": "h3",
+        "t": "Dinner Worth Booking"
+      },
+      {
+        "k": "p",
+        "t": "**Night + Market WeHo, 9043 Sunset Blvd.** Chef Kris Yenbamroong serves Thai street food and natural wine in a lively room. This is the only Night + Market that takes reservations, according to [The Infatuation](https://www.theinfatuation.com/los-angeles/reviews/night-market-west-hollywood), and it is usually open Tuesday through Sunday evenings. It is a good choice for groups."
+      },
+      {
+        "k": "p",
+        "t": "**The Tower Bar, Sunset Tower Hotel, 8358 Sunset Blvd.** The room is dark and glamorous, with views of the city on both sides of the lobby. The menu is Californian. Reserve ahead for dinner, and ask whether there is live music that night."
+      },
+      {
+        "k": "p",
+        "t": "**Ardor, The West Hollywood EDITION, 9040 Sunset Blvd.** Chef John Fraser's restaurant is vegetable-forward, with California cooking and a garden terrace. It carries Michelin recognition. Check which days it serves dinner, because the hotel has changed its schedule."
+      },
+      {
+        "k": "p",
+        "t": "**Sushi Park, 8539 Sunset Blvd., Suite 20.** The room is on the second floor of a plain strip mall, and the meal is omakase only. [The Infatuation](https://www.theinfatuation.com/los-angeles/reviews/sushi-park) reports that dinners average at least \\$200 a person. Book through the restaurant, and expect limited hours."
+      },
+      {
+        "k": "h3",
+        "t": "Casual and Late-Night"
+      },
+      {
+        "k": "p",
+        "t": "**Mel's Drive-In, 8585 Sunset Blvd.** This Googie-style diner has served the Strip since 1997. It is the easy choice after a show. Hours have varied by source, so check before you rely on it being open 24 hours."
+      },
+      {
+        "k": "p",
+        "t": "**The Rainbow Bar & Grill, 9015 Sunset Blvd.** It opened in 1972 and has served pizza and American and Italian dishes through decades of rock history. It is a casual stop, and the patio looks onto the Strip."
+      },
+      {
+        "k": "h3",
+        "t": "Hotel Restaurants Open to Non-Guests"
+      },
+      {
+        "k": "p",
+        "t": "Several hotel restaurants take outside reservations. The Roof at the EDITION is a popular Friday scene, and the Sunset Marquis's Cavatina serves Mediterranean small plates. Hotel Ziggy's B-Side is a pizza restaurant by the pool. Call ahead on busy nights, since policies for non-guests can change."
+      },
+      {
+        "k": "h3",
+        "t": "Parking for Dinner"
+      },
+      {
+        "k": "p",
+        "t": "Most of these restaurants offer valet or point to a nearby garage. If you are staying at a Strip hotel, walking is often faster than moving the car. See the parking notes at the top of this guide."
+      },
+      {
+        "k": "h2",
+        "t": "Best Bars and Nightlife on the Sunset Strip"
+      },
+      {
+        "k": "p",
+        "t": "The Strip is known for live music, comedy and hotel rooftops. Plan around one main event per night, because traffic and parking make it hard to bar-hop by car."
+      },
+      {
+        "k": "h3",
+        "t": "Live Music Venues"
+      },
+      {
+        "k": "p",
+        "t": "Three of the Strip's best-known music rooms sit within a few blocks of each other, and the West Hollywood City Council gave landmark status to the [Whisky a Go Go, the Roxy and the Rainbow in 2019](https://www.kcrw.com/shows/greater-la/stories/sunset-strip-nightclubs-made-historic-landmarks)."
+      },
+      {
+        "k": "ul",
+        "items": [
+          "**Whisky a Go Go, 8901 Sunset Blvd.** The club opened in January 1964 and became the house stage for bands including The Doors. It remains a working venue for rock and metal acts.",
+          "**The Viper Room, 8852 Sunset Blvd.** This small club opened in 1993 and holds about 250 people. It books rising rock bands and has a long history on the Strip.",
+          "**The Roxy Theatre, 9009 Sunset Blvd.** Lou Adler, David Geffen and others opened the Roxy in 1973. It is an all-ages venue, and admission varies by show. [Visit West Hollywood](https://www.visitwesthollywood.com/?p=658831) lists a valet lot between the Roxy and the Rainbow and a garage across the street. That page listed valet at about \\$7 to \\$10 and the garage at about \\$5 to \\$7 when it was published, so confirm current prices."
+        ]
+      },
+      {
+        "k": "h3",
+        "t": "Comedy"
+      },
+      {
+        "k": "p",
+        "t": "**The Comedy Store, 8433 Sunset Blvd.** The club opened in 1972 and books stand-up in several rooms every night. Every show is 21 and over and carries a two-drink minimum. [The Comedy Store's own guide](https://thecomedystore.com/what-to-expect-when-you-arrive) says the drinks do not have to be alcohol and that phones go into sealed pouches during the show. There is no free parking on site, so use a nearby garage or a rideshare."
+      },
+      {
+        "k": "h3",
+        "t": "Hotel Bars and Rooftops"
+      },
+      {
+        "k": "p",
+        "t": "The Strip's hotels run some of its best bars, and most are open to non-guests. Policies change, so call ahead on weekends."
+      },
+      {
+        "k": "ul",
+        "items": [
+          "**The Tower Bar** at Sunset Tower is the classic. It suits a quiet, well-dressed evening.",
+          "**The Roof** at the West Hollywood EDITION is a rooftop bar with wide city views and a popular Friday scene. The hotel's basement nightclub, Sunset, opens on weekends.",
+          "**White Rabbit Sky Lounge** at The Valorian replaces the Mondrian's Skybar. If a guide still points you to Skybar, it is out of date.",
+          "**Bar 1200** at the Sunset Marquis is the hotel's late-night bar, lined with rock photography.",
+          "**The Sun Rose** hosts live music in a 100-seat room, and its rooftop pool and bar are a good stop before dinner."
+        ]
+      },
+      {
+        "k": "h3",
+        "t": "Rock Bars"
+      },
+      {
+        "k": "p",
+        "t": "The Rainbow Bar & Grill, at 9015 Sunset Blvd., is the best-known rock bar on the Strip. It has been a musician's hangout since 1972, and the walls are covered in memorabilia. Visit early if you want a booth."
+      },
+      {
+        "k": "h3",
+        "t": "A Simple Night-Out Plan"
+      },
+      {
+        "k": "ol",
+        "items": [
+          "Start with a drink at a hotel rooftop for golden hour.",
+          "Book dinner within walking distance of your hotel.",
+          "Finish at one venue, either a live show or comedy, and take a rideshare home."
+        ]
+      },
+      {
+        "k": "h2",
+        "t": "Which Part of the Sunset Strip Should You Stay In?"
+      },
+      {
+        "k": "p",
+        "t": "Street numbers on Sunset Boulevard rise from east to west along the Strip, so an address tells you where you are. The Strip feels different at each end."
+      },
+      {
+        "k": "table",
+        "head": [
+          "Section",
+          "Street numbers",
+          "What is here",
+          "Best for"
+        ],
+        "rows": [
+          [
+            "East",
+            "8200s to 8300s",
+            "Chateau Marmont (8221), Sunset Tower (8358)",
+            "Quiet stays, history, privacy"
+          ],
+          [
+            "Middle",
+            "8400s to 8500s",
+            "Andaz, The Sun Rose, The Valorian, Hotel Ziggy, 1 Hotel, The Comedy Store, Sushi Park, Mel's; Sunset Marquis one block off",
+            "The widest choice of hotels, walking to dinner and a show"
+          ],
+          [
+            "West",
+            "8800s to 9000s",
+            "The Viper Room, Whisky a Go Go, The Roxy, Rainbow Bar & Grill, The EDITION, Night + Market",
+            "Live music and nightlife, closest to Beverly Hills"
+          ]
+        ]
+      },
+      {
+        "k": "p",
+        "t": "The middle section is the easiest base if you want to walk. Several hotels, a comedy club and restaurants sit within a few blocks of each other. The west end has the music venues and the EDITION, and it suits you if you plan to spend the evening at a show. The east end is calmer and closer to the Hollywood Hills."
+      },
+      {
+        "k": "p",
+        "t": "If you want the benefits of the Strip without the noise, choose a hotel set back from Sunset, such as the Sunset Marquis, or one on the hillside above it."
+      },
+      {
+        "k": "h2",
+        "t": "Staying Near the Sunset Strip While You House Hunt"
+      },
+      {
+        "k": "p",
+        "t": "A hotel on the Strip is a practical base if you are buying in the Hollywood Hills. The hillside streets above Sunset are minutes away, so you can see several homes in a day and return to the same area at different hours. Alexandra Kerr, a Los Angeles REALTOR® and Estates Director at Compass, serves the Hollywood Hills, the Sunset Strip and the neighborhoods around them. She has spent more than a decade guiding clients into and out of Los Angeles, and her relocation work includes buyers who arrive for short, focused trips."
+      },
+      {
+        "k": "h3",
+        "t": "Use Your Stay to Test the Neighborhood"
+      },
+      {
+        "k": "p",
+        "t": "A home near the Strip is a different purchase from a home a few miles away. Before you make an offer, use your hotel stay to check the things a listing cannot show:"
+      },
+      {
+        "k": "ul",
+        "items": [
+          "**Noise.** Visit the street on a Friday or Saturday night as well as on a weekday afternoon. Sound from Sunset Boulevard carries differently depending on the lot and the hillside.",
+          "**Access.** Drive the route to the house at rush hour, and again late at night. Narrow hillside roads can be slow, and some have limited parking.",
+          "**Parking.** Ask where guests and service vehicles park, since street parking near the Strip is tight.",
+          "**Event nights.** Concerts and comedy shows increase traffic and rideshare activity close to the venues."
+        ]
+      },
+      {
+        "k": "p",
+        "t": "Our guides to [buying a hillside home in the Hollywood Hills](/journal/buying-a-hillside-home-in-the-hollywood-hills) and [five things to know before buying a Hollywood Hills home](/journal/5-things-to-know-before-buying-a-hollywood-hills-home) cover slopes, retaining walls, fire zones, insurance and permits in more detail."
+      },
+      {
+        "k": "h3",
+        "t": "Moving From Out of State"
+      },
+      {
+        "k": "p",
+        "t": "If you are relocating, book a hotel for the first week of your search, and look at homes before you commit to a neighborhood. Our guides to [moving to Los Angeles from New York](/journal/moving-to-los-angeles-from-new-york) and the [cost of living in Los Angeles](/journal/cost-of-living-los-angeles) explain what to expect, and the [relocation page](/relocation) shows how a remote or short-trip purchase works."
+      },
+      {
+        "k": "h3",
+        "t": "What Homes Near the Strip Look Like"
+      },
+      {
+        "k": "p",
+        "t": "The areas just above Sunset are mostly hillside homes, many with views, privacy and gated or narrow access. If you are curious about prices, read our overview of [luxury real estate for sale on the Sunset Strip](/journal/luxury-real-estate-for-sale-sunset-strip), or see the [Sunset Strip neighborhood guide](/neighborhoods/sunset-strip) and the [Hollywood Hills neighborhood guide](/neighborhoods/hollywood-hills)."
+      },
+      {
+        "k": "faq"
+      },
+      {
+        "k": "h2",
+        "t": "Thinking About Living Near the Sunset Strip?"
+      },
+      {
+        "k": "p",
+        "t": "A weekend on the Strip shows you the energy. A home in the hills above it is a quieter, more private version of the same address. If you are weighing a move, start with a conversation."
+      },
+      {
+        "k": "ul",
+        "items": [
+          "Browse homes through the [home search](/home-search).",
+          "Learn more about [Alexandra Kerr](/about) and her approach.",
+          "Or [contact Alexandra](/contact) directly, or call (310) 795-1440, for a no-obligation conversation."
+        ]
+      },
+      {
+        "k": "p",
+        "t": "Alexandra Kerr is a Los Angeles REALTOR® and Estates Director at Compass, DRE# 01911486."
+      },
+      {
+        "k": "p",
+        "t": "This guide is general information, not travel, legal or tax advice. Hotel names, addresses, hours, rates and policies change often. We checked the details here against hotel, venue and city sources in December 2026, but confirm them directly before you book or visit."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the best hotels near Sunset Strip?",
+        "a": "It depends on the trip. Sunset Tower and Chateau Marmont suit travelers who want classic Hollywood. The Sunset Marquis is a quiet base one block off the Strip. The West Hollywood EDITION, The Sun Rose and The Valorian offer rooftops and views, and Hotel Ziggy suits a music-focused stay."
+      },
+      {
+        "q": "Is the Sunset Strip walkable?",
+        "a": "In sections, yes. Hotels, restaurants and clubs cluster close together around the middle of the Strip, and Visit West Hollywood recommends exploring on foot. Walking the full length of about 1.5 miles is harder because of the hills and traffic, so combine walking with short rideshares."
+      },
+      {
+        "q": "Where do you park on the Sunset Strip?",
+        "a": "Options include valet, paid garages and metered street spaces. West Hollywood meters take cards, or you can pay by text to 77447. Most Strip hotels charge for parking, and rates change, so ask when you book."
+      },
+      {
+        "q": "Which Sunset Strip hotels have a rooftop pool or bar?",
+        "a": "The Andaz, The Sun Rose and The Valorian have rooftop pools. The West Hollywood EDITION has The Roof, The Valorian has White Rabbit Sky Lounge, and 1 Hotel West Hollywood has a rooftop cocktail lounge."
+      },
+      {
+        "q": "Is the Sunset Strip a good area to stay while house hunting in Los Angeles?",
+        "a": "Yes, if you are looking in the Hollywood Hills, Sunset Strip or nearby areas. A Strip hotel puts you minutes from the hillside streets and lets you see how a neighborhood sounds and moves at night. Alexandra Kerr can help you plan showings around a short trip. Start on the [relocation page](/relocation)."
+      }
+    ]
+  },
+  {
     slug: "sunset-strip-guide-map-homes",
     title: "Where Is Sunset Strip? Map, Boundaries and Nearby Homes",
     seoTitle: "Where Is Sunset Strip? Map, Boundaries and Nearby Homes",
