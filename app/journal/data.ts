@@ -52,6 +52,563 @@ export type Post = {
 // Newest first. `img` values are stock placeholders pending the real article art.
 export const POSTS: Post[] = [
   {
+    "slug": "luxury-homes-hollywood-hills-budget-guide",
+    "title": "Luxury Homes in Hollywood Hills: What Your Budget Buys",
+    "seoTitle": "Luxury Homes in Los Angeles’ Hollywood Hills: Budget Guide",
+    "description": "See what luxury homes in Los Angeles’ Hollywood Hills cost, with real examples from under $2 million to over $10.9 million and the costs to plan for.",
+    "date": "December 28, 2026",
+    "iso": "2026-12-28",
+    "tag": "Buying",
+    "excerpt": "What luxury homes in the Hollywood Hills cost, from character houses under $2 million to trophy estates, with real examples and the costs to plan for.",
+    "body": [
+      {
+        "k": "p",
+        "t": "Luxury homes in Los Angeles’ Hollywood Hills generally start to feel like true luxury somewhere above $2 million, well over the area’s typical sale price. From there, your budget mostly buys better views, more usable land, stronger renovations and more privacy."
+      },
+      {
+        "k": "p",
+        "t": "This guide walks through five price bands with real examples. It also covers the costs and checks that can change what your money is really worth."
+      },
+      {
+        "k": "h2",
+        "t": "What Your Budget Buys at a Glance"
+      },
+      {
+        "k": "table",
+        "head": [
+          "Budget",
+          "What to expect",
+          "Common trade-off"
+        ],
+        "rows": [
+          [
+            "Under $2 million",
+            "Character homes, often around 2,000 to 2,400 square feet",
+            "Small or steep lots, stairs, older systems"
+          ],
+          [
+            "$2 million to $3 million",
+            "Stronger setting or finishes, some views",
+            "Limited yard or parking"
+          ],
+          [
+            "$3 million to $5.4 million",
+            "Larger or fully reimagined homes, pools more likely",
+            "You rarely get every item on your list"
+          ],
+          [
+            "$5.4 million to $10.9 million",
+            "Larger lots, bigger floor plans, prime streets",
+            "Measure ULA applies to a City of Los Angeles sale"
+          ],
+          [
+            "$10.9 million and up",
+            "Estates, newer showpieces, trophy views",
+            "Higher ULA rate and higher upkeep"
+          ]
+        ]
+      },
+      {
+        "k": "h2",
+        "t": "What Counts as a Luxury Home in the Hollywood Hills?"
+      },
+      {
+        "k": "p",
+        "t": "There is no official cutoff. Listing sites often tag homes as luxury without stating a price or size rule."
+      },
+      {
+        "k": "p",
+        "t": "For context, [Redfin](https://www.redfin.com/neighborhood/547223/CA/Los-Angeles/Hollywood-Hills) put the Hollywood Hills median sale price for all home types at $1,693,611 in November 2026. In Hollywood Hills West, which covers much of the area above the Sunset Strip, [its median was $2,033,932](https://www.redfin.com/neighborhood/1293/CA/Los-Angeles/Hollywood-Hills-West) for the same month."
+      },
+      {
+        "k": "p",
+        "t": "Those figures include condos, and boundaries differ between sites. Treat them as a starting point, not a value for any one house."
+      },
+      {
+        "k": "h2",
+        "t": "Under $2 Million: Character First"
+      },
+      {
+        "k": "p",
+        "t": "This budget can buy a real Hollywood Hills house, often with period detail and a hillside setting. Expect to trade away some yard, parking or modern updates."
+      },
+      {
+        "k": "p",
+        "t": "Three of Alexandra Kerr’s past sales show the range:"
+      },
+      {
+        "k": "ul",
+        "items": [
+          "[8757 Arlene Terrace](/properties/8757-arlene-terrace): $1,900,000 for 3 bedrooms, 3 baths and 2,078 square feet, built in 1954.",
+          "[1954 Pinehurst](/properties/1954-pinehurst): $1,930,000 for 3 bedrooms, 2 baths and 2,363 square feet.",
+          "[6937 Camrose Drive](/properties/6937-camrose-drive-los-angeles-90068): $1,735,000 for 3 bedrooms, 3 baths and 2,310 square feet."
+        ]
+      },
+      {
+        "k": "p",
+        "t": "These are past sales, so use them to picture the size and style, not today’s price."
+      },
+      {
+        "k": "h2",
+        "t": "$2 Million to $3 Million: A Stronger Setting"
+      },
+      {
+        "k": "p",
+        "t": "Here you can ask for more. A better outlook, a finished garden or a quieter street may come within reach, though rarely all three."
+      },
+      {
+        "k": "p",
+        "t": "[2033 High Tower Drive](/properties/2033-high-tower-drive-los-angeles-90068), another past sale, is shown at $2,158,000. The 1924 home has 3 bedrooms, 2,225 square feet, hillside views and a multi-level patio on a cul-de-sac."
+      },
+      {
+        "k": "h2",
+        "t": "$3 Million to $5.4 Million: Space and Finish"
+      },
+      {
+        "k": "p",
+        "t": "This is where fully reimagined homes and private pools become more realistic. You should still check how much of the lot you can actually use."
+      },
+      {
+        "k": "p",
+        "t": "[5523 Tuxedo Terrace](/properties/5523-tuxedo-terrace-los-angeles-90068) sold for $3,130,000. It is a 1962 mid-century home of 2,757 square feet with a pool, spa, dedicated office and owned solar with batteries."
+      },
+      {
+        "k": "p",
+        "t": "Near the top of this band, look hard at view quality and construction. A new kitchen is easier to change than a narrow road or a weak view."
+      },
+      {
+        "k": "h2",
+        "t": "$5.4 Million to $10.9 Million: Prime Streets and Larger Homes"
+      },
+      {
+        "k": "p",
+        "t": "This band opens up larger floor plans and more established luxury streets. It also brings Measure ULA into the math for City of Los Angeles sales."
+      },
+      {
+        "k": "p",
+        "t": "On December 24, 2026, asking prices included $5,995,000 on Outpost Drive and $7,250,000 on Mulholland Drive. The first offered 4 bedrooms and 4,346 square feet, and the second 4 bedrooms and 5,600 square feet."
+      },
+      {
+        "k": "p",
+        "t": "Closed sales show the upper part of the band. A Bird Streets home of about 5,700 square feet on nearly half an acre sold for $8.35 million in December 2025."
+      },
+      {
+        "k": "p",
+        "t": "A 1926 Mediterranean above the Sunset Strip was reported sold for $10.5 million in late 2026, after listing at $11.9 million. It has a main house of about 5,900 square feet, a guest house and a 0.58-acre lot."
+      },
+      {
+        "k": "h2",
+        "t": "$10.9 Million and Up: Estates and Trophy Views"
+      },
+      {
+        "k": "p",
+        "t": "At this level, you are paying for scale, design and a setting that is hard to copy. Asking prices and closing prices can sit far apart."
+      },
+      {
+        "k": "p",
+        "t": "An XTEN Architecture home of about 11,179 square feet in the Bird Streets [sold for $18.5 million in September 2026](https://www.jasonbergmanrealestate.com/communities/bird-streets-real-estate). It had previously been listed at $24,995,000."
+      },
+      {
+        "k": "p",
+        "t": "In January 2025, a Bird Streets estate with about 14,000 square feet on roughly 1.5 acres traded for $24 million. Its features included a theater and parking for more than 20 cars."
+      },
+      {
+        "k": "h2",
+        "t": "Where Your Budget Goes in the Hollywood Hills"
+      },
+      {
+        "k": "p",
+        "t": "Two homes at the same price can feel completely different. The pocket, the road and the lot often explain why."
+      },
+      {
+        "k": "ul",
+        "items": [
+          "**Beachwood Canyon and Hollywoodland:** Look here for older character homes and a canyon feel. Stairs, narrow streets and visitor traffic deserve a visit in person.",
+          "**Outpost Estates:** An established pocket known for architectural character and privacy.",
+          "**Laurel Canyon and Nichols Canyon:** Wooded, winding settings where greenery may matter more than a skyline view.",
+          "**The Bird Streets:** Above the Sunset Strip, with some of the area’s highest prices for views and privacy."
+        ]
+      },
+      {
+        "k": "p",
+        "t": "For a closer look, see our [Hollywood Hills neighborhood guide](/neighborhoods/hollywood-hills) and [Sunset Strip luxury guide](/journal/luxury-real-estate-for-sale-sunset-strip). If design leads your search, start with our [mid-century modern buyer’s guide](/journal/mid-century-modern-homes-los-angeles)."
+      },
+      {
+        "k": "h2",
+        "t": "Costs Beyond the Purchase Price"
+      },
+      {
+        "k": "h3",
+        "t": "Measure ULA"
+      },
+      {
+        "k": "p",
+        "t": "For City of Los Angeles sales closing after June 30, 2026, the [Office of Finance lists](https://finance.lacity.gov/faq/measure-ula) a 4% tax above $5.4 million and under $10.9 million. The rate is 5.5% at $10.9 million or more, and the City’s 0.45% base transfer tax is separate."
+      },
+      {
+        "k": "p",
+        "t": "The tax applies to the full price, not only the amount over the line. On a $6 million sale, that means $240,000 in ULA."
+      },
+      {
+        "k": "p",
+        "t": "It is usually discussed as a seller cost, but your contract decides who pays. Remember it when you think about your own resale."
+      },
+      {
+        "k": "h3",
+        "t": "Loans, Property Tax and Insurance"
+      },
+      {
+        "k": "p",
+        "t": "The [2027 conforming loan limit in Los Angeles County](https://www.hsh.com/ls-ca.html?sh_state=CA) is $1,283,100 for a single-family home. Borrow more than that and you will need a jumbo loan, which can carry stricter rules."
+      },
+      {
+        "k": "p",
+        "t": "California property tax starts at 1% of assessed value, plus voter-approved local charges. A purchase usually resets the assessed value, so do not rely on the seller’s bill."
+      },
+      {
+        "k": "p",
+        "t": "Get insurance quotes before you remove contingencies. The California FAIR Plan caps residential coverage at $3 million per location, so a high-value home may need extra coverage from another insurer."
+      },
+      {
+        "k": "h2",
+        "t": "What to Check Before You Offer"
+      },
+      {
+        "k": "p",
+        "t": "Order a general inspection, then add geotechnical, drainage, retaining wall and sewer reviews as the lot requires. Compare the permit record with the rooms and square footage being marketed."
+      },
+      {
+        "k": "p",
+        "t": "Confirm the fire hazard zone, brush clearance duties and road access. Our [hillside buying guide](/journal/buying-a-hillside-home-in-the-hollywood-hills) and [5 things to know before buying](/journal/5-things-to-know-before-buying-a-hollywood-hills-home) walk through each step."
+      },
+      {
+        "k": "faq"
+      },
+      {
+        "k": "h2",
+        "t": "Your Next Step"
+      },
+      {
+        "k": "p",
+        "t": "Luxury homes in Los Angeles’ Hollywood Hills cover a wide range, from character houses under $2 million to estates above $18 million. Pick your top two priorities before you tour, because they will narrow the search faster than price alone."
+      },
+      {
+        "k": "p",
+        "t": "Browse current listings through [home search](/home-search), or [schedule a consultation](/contact) with Alexandra Kerr at (310) 795-1440. Curious about famous streets first? Read about [celebrity homes in the Hollywood Hills](/journal/celebrity-homes-in-hollywood-hills)."
+      },
+      {
+        "k": "p",
+        "t": "Prices and listings reflect sources checked December 24, 2026, and can change at any time. This is general information, not financial, legal, tax or insurance advice. Equal Housing Opportunity."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the price per square foot in the Hollywood Hills?",
+        "a": "Movoto showed median asking prices of $784 per square foot in Hollywood Hills and $894 in Hollywood Hills West in November 2026. View homes and prime streets can run far higher."
+      },
+      {
+        "q": "Are there luxury condos in the Hollywood Hills?",
+        "a": "Yes, condos appear alongside houses, especially on the lower slopes and near the Sunset Strip. Review dues, reserves, parking and building rules before you offer."
+      },
+      {
+        "q": "Can you buy an off-market home here?",
+        "a": "Sometimes. Some owners prefer a quiet sale, so ask your agent about private opportunities and still compare them with public sales."
+      },
+      {
+        "q": "Is a home with a view worth more?",
+        "a": "Usually, but the size of the premium varies by property. Ask whether neighbors, trees or new construction could change the view."
+      }
+    ]
+  },
+  {
+    "slug": "where-is-los-feliz",
+    "title": "Where Is Los Feliz in California? Map, ZIP Code & Pronunciation",
+    "seoTitle": "Where Is Los Feliz in California? Map, ZIP & Pronunciation",
+    "description": "Where is Los Feliz in California? See its map, boundaries and ZIP code, how locals say the name, and what to know about living there.",
+    "date": "December 28, 2026",
+    "iso": "2026-12-28",
+    "tag": "Buying",
+    "excerpt": "Where Los Feliz sits in Los Angeles, its map and boundaries, the 90027 ZIP code, how locals say the name and what living there is like.",
+    "body": [
+      {
+        "k": "p",
+        "t": "Where is Los Feliz in California? Los Feliz is a hillside neighborhood in the City of Los Angeles, just east of Hollywood and directly south of Griffith Park. Its main ZIP code is 90027."
+      },
+      {
+        "k": "p",
+        "t": "This guide covers the map, the boundaries, the ZIP code and how to say the name. You will also find the pockets, landmarks and daily details that matter if you are thinking about living here."
+      },
+      {
+        "k": "h2",
+        "t": "Los Feliz at a Glance"
+      },
+      {
+        "k": "table",
+        "head": [
+          "Detail",
+          "Answer"
+        ],
+        "rows": [
+          [
+            "City",
+            "Los Angeles"
+          ],
+          [
+            "County",
+            "Los Angeles County"
+          ],
+          [
+            "State",
+            "California"
+          ],
+          [
+            "Main ZIP code",
+            "90027"
+          ],
+          [
+            "Area codes",
+            "213 and 323"
+          ],
+          [
+            "Common pronunciation",
+            "lohs FEE-lis"
+          ],
+          [
+            "Best-known landmark nearby",
+            "Griffith Observatory"
+          ]
+        ]
+      },
+      {
+        "k": "h2",
+        "t": "Where Is Los Feliz in California?"
+      },
+      {
+        "k": "p",
+        "t": "Los Feliz sits in central Los Angeles, at the foot of the Santa Monica Mountains. It is not a separate city, so your mail, permits and city services all run through Los Angeles."
+      },
+      {
+        "k": "p",
+        "t": "Hollywood lies to the west, and [Silver Lake](/neighborhoods/silver-lake) is to the southeast. East Hollywood borders the south side, while Atwater Village sits across the Los Angeles River to the east."
+      },
+      {
+        "k": "p",
+        "t": "Downtown Los Angeles and Burbank are each roughly 7 miles away. Drive times swing a lot with traffic, so test your own commute at the hour you would actually make it."
+      },
+      {
+        "k": "h2",
+        "t": "Los Feliz Map and Boundaries"
+      },
+      {
+        "k": "p",
+        "t": "No single official line defines the neighborhood. The boundaries below follow the Los Angeles Times’ Mapping L.A. project, as [summarized by Wikipedia](https://en.wikipedia.org/wiki/Los_Feliz,_Los_Angeles)."
+      },
+      {
+        "k": "table",
+        "head": [
+          "Side",
+          "Boundary"
+        ],
+        "rows": [
+          [
+            "North",
+            "Griffith Park"
+          ],
+          [
+            "East",
+            "Los Angeles River"
+          ],
+          [
+            "Southeast",
+            "Hyperion Avenue and Griffith Park Boulevard"
+          ],
+          [
+            "South",
+            "Fountain Avenue and Hollywood Boulevard"
+          ],
+          [
+            "West and northwest",
+            "Western Avenue, Los Feliz Boulevard and Fern Dell Drive"
+          ]
+        ]
+      },
+      {
+        "k": "p",
+        "t": "Other groups draw it differently. For example, the Los Feliz Improvement Association extends its area west to Canyon Drive, which takes in part of the hills near the [Hollywood Hills](/neighborhoods/hollywood-hills)."
+      },
+      {
+        "k": "p",
+        "t": "In practice, listings do not always agree on where Los Feliz ends. Before you rely on a neighborhood name, check the street address on a map."
+      },
+      {
+        "k": "h2",
+        "t": "How Do You Pronounce Los Feliz?"
+      },
+      {
+        "k": "p",
+        "t": "Most Angelenos say **lohs FEE-lis**. The traditional Spanish pronunciation is closer to **lohs feh-LEES**."
+      },
+      {
+        "k": "p",
+        "t": "You will hear both around town, and locals have debated it for years. If you want to sound like most people you meet, go with FEE-lis."
+      },
+      {
+        "k": "p",
+        "t": "The name comes from the Feliz family. José Vicente Feliz received Rancho Los Feliz as a Spanish land grant in 1795, and the neighborhood still carries his name."
+      },
+      {
+        "k": "p",
+        "t": "Later, Griffith J. Griffith bought a large part of the old rancho. He gave much of that land to the city, and it became Griffith Park."
+      },
+      {
+        "k": "h2",
+        "t": "Los Feliz ZIP Code"
+      },
+      {
+        "k": "p",
+        "t": "The main Los Feliz ZIP code is **90027**. It also covers land outside the neighborhood, including much of the Griffith Park area."
+      },
+      {
+        "k": "p",
+        "t": "Addresses near the edges can carry a neighboring code, such as 90028, 90029, 90039 or 90068. A ZIP code is a mail route, not a neighborhood border."
+      },
+      {
+        "k": "p",
+        "t": "So confirm the exact code with the [USPS ZIP Code Lookup](https://tools.usps.com/zip-code-lookup.htm) before you fill out a loan, insurance or school form."
+      },
+      {
+        "k": "h2",
+        "t": "Areas Inside Los Feliz"
+      },
+      {
+        "k": "p",
+        "t": "Los Feliz changes quickly from one street to the next. Flat blocks near the shops live very differently from the winding roads above Los Feliz Boulevard."
+      },
+      {
+        "k": "ul",
+        "items": [
+          "**Los Feliz Village:** The shopping and dining core around Vermont and Hillhurst Avenues.",
+          "**Laughlin Park:** A small gated enclave known for large, older estates.",
+          "**Franklin Hills:** A hillside pocket toward Silver Lake, with narrow streets and varied homes.",
+          "**Los Feliz Estates and Los Feliz Hills:** Residential streets north of Los Feliz Boulevard, climbing toward Griffith Park."
+        ]
+      },
+      {
+        "k": "p",
+        "t": "If you are comparing pockets, visit each one twice. A weekday evening and a weekend afternoon can show you very different parking and traffic."
+      },
+      {
+        "k": "h2",
+        "t": "What Is Los Feliz Known For?"
+      },
+      {
+        "k": "p",
+        "t": "Los Feliz is known for Griffith Park, historic architecture and a walkable village. Those three things explain much of its pull."
+      },
+      {
+        "k": "h3",
+        "t": "Griffith Park and the Observatory"
+      },
+      {
+        "k": "p",
+        "t": "[Griffith Observatory](https://griffithobservatory.lacity.gov/visit/) sits in the park just above the neighborhood, and admission to the building is free. It is generally open Tuesday through Friday from noon to 10 p.m., weekends from 10 a.m. to 10 p.m., and closed Mondays."
+      },
+      {
+        "k": "p",
+        "t": "Parking closest to the building costs money and fills up. Holiday hours can differ, so check before you go."
+      },
+      {
+        "k": "h3",
+        "t": "Architecture You Can Trace Street by Street"
+      },
+      {
+        "k": "p",
+        "t": "Frank Lloyd Wright’s Ennis House stands in the Los Feliz hills. His son, Lloyd Wright, designed the Sowden House on Franklin Avenue, and Richard Neutra’s Lovell Health House is on Dundee Drive."
+      },
+      {
+        "k": "p",
+        "t": "These are private properties, so view them respectfully from the street where they are visible. For a public visit, [Hollyhock House](https://culture.lacity.gov/cultural-centers/hollyhock-house) at nearby Barnsdall Art Park offers tours Thursday through Saturday with advance tickets."
+      },
+      {
+        "k": "p",
+        "t": "You will also find Spanish Colonial Revival and mid-century homes across the area. Our [mid-century modern buyer’s guide](/journal/mid-century-modern-homes-los-angeles) explains what to inspect, and the [Mills Act guide](/journal/mills-act-los-angeles) covers the property tax program for qualifying historic homes."
+      },
+      {
+        "k": "h2",
+        "t": "Getting Around Los Feliz"
+      },
+      {
+        "k": "p",
+        "t": "The US-101 and Interstate 5 freeways are both close by. Metro’s B Line stops at Vermont/Sunset, on the southern side of the area, and connects to Hollywood and Downtown."
+      },
+      {
+        "k": "p",
+        "t": "The DASH Observatory/Los Feliz bus links the station area with the Observatory. You can walk to many errands near the Village, but most hillside homes call for a car."
+      },
+      {
+        "k": "h2",
+        "t": "Thinking About Living in Los Feliz?"
+      },
+      {
+        "k": "p",
+        "t": "Los Feliz suits buyers who want character, park access and a central location. The trade-offs can include tight parking, steep streets and older systems behind a beautiful front door."
+      },
+      {
+        "k": "p",
+        "t": "Hillside homes need extra care with slopes, drainage, retaining walls and insurance. Our [hillside buying guide](/journal/buying-a-hillside-home-in-the-hollywood-hills) was written for the Hollywood Hills, but many of the same checks apply here."
+      },
+      {
+        "k": "p",
+        "t": "For homes and recent sales, see our [Los Feliz neighborhood page](/neighborhoods/los-feliz). To compare budgets and areas, read about [wealthy Los Angeles neighborhoods](/journal/wealthiest-neighborhoods-in-los-angeles) and the [cost of living in Los Angeles](/journal/cost-of-living-los-angeles)."
+      },
+      {
+        "k": "p",
+        "t": "Moving from out of state? Alexandra Kerr’s [relocation page](/relocation) explains how video tours and a remote purchase can work."
+      },
+      {
+        "k": "faq"
+      },
+      {
+        "k": "h2",
+        "t": "Your Next Step in Los Feliz"
+      },
+      {
+        "k": "p",
+        "t": "So, where is Los Feliz in California? It is in the City of Los Angeles, between Hollywood and the Los Angeles River, with Griffith Park along its northern edge."
+      },
+      {
+        "k": "p",
+        "t": "If you want a closer read on a specific street, [contact Alexandra Kerr](/contact) or call (310) 795-1440. Selling a home here? Start with a [home valuation](/home-valuation)."
+      },
+      {
+        "k": "p",
+        "t": "This guide is general information, not legal, tax or insurance advice. Boundaries, hours and ZIP code assignments can change, so verify details that affect your decision. Equal Housing Opportunity."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does Los Feliz mean “happy” in Spanish?",
+        "a": "Feliz does mean happy in Spanish. Here, though, it is a family name, so Los Feliz means “the Feliz family” and not “the happy ones.”"
+      },
+      {
+        "q": "Is the Hollywood Sign in Los Feliz?",
+        "a": "No, the sign is west of the neighborhood on Mount Lee. You can see it from parts of the area and from Griffith Observatory."
+      },
+      {
+        "q": "Do you need a ticket to visit Griffith Observatory?",
+        "a": "You do not need one to enter the building or walk the grounds. Planetarium shows and nearby parking cost extra."
+      },
+      {
+        "q": "Can you tour the Ennis House?",
+        "a": "The Ennis House is a private property, so do not plan on a tour. Hollyhock House is the easier way to see Frank Lloyd Wright’s work nearby."
+      },
+      {
+        "q": "Are there condos in Los Feliz?",
+        "a": "Yes, you will find condos as well as apartments and single-family homes. Review HOA dues, reserves and rules before you make an offer."
+      }
+    ]
+  },
+  {
     "slug": "hollywood-hills-california-east-vs-west",
     "title": "Hollywood Hills, California: East vs West, Canyons and Map",
     "seoTitle": "Hollywood Hills, California: East vs West, Canyons & Map",
