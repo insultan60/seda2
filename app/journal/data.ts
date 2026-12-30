@@ -330,8 +330,8 @@ export const POSTS: Post[] = [
     "date": "December 28, 2026",
     "iso": "2026-12-28",
     "tag": "Buying",
-    "img": "/journal/los-feliz-map-boundaries.png",
-    "imgAlt": "Schematic map of Los Feliz, Los Angeles: Griffith Park to the north, the LA River to the east and its main pockets, not to scale",
+    "img": "/journal/los-feliz-griffith-observatory.jpg",
+    "imgAlt": "Griffith Observatory above the Los Feliz neighborhood in Los Angeles",
     "excerpt": "Where Los Feliz sits in Los Angeles, its map and boundaries, the 90027 ZIP code, how locals say the name and what living there is like.",
     "body": [
       {
@@ -402,6 +402,12 @@ export const POSTS: Post[] = [
       {
         "k": "h2",
         "t": "Los Feliz Map and Boundaries"
+      },
+      {
+        "k": "img",
+        "src": "/journal/los-feliz-map-boundaries.png",
+        "alt": "Schematic map of Los Feliz, Los Angeles: Griffith Park to the north, the LA River to the east and its main pockets, not to scale",
+        "cap": "Los Feliz runs from Griffith Park south to Fountain Ave and Hollywood Blvd, with the LA River on its east edge. Not to scale."
       },
       {
         "k": "p",
@@ -621,8 +627,8 @@ export const POSTS: Post[] = [
     "iso": "2026-12-17",
     "tag": "Buying",
     "excerpt": "Where is the Hollywood Hills, California? The boundaries, the two ways to draw the East and West line, a canyon-by-canyon guide and what hillside living involves.",
-    "img": "/journal/hollywood-hills-east-west-map.png",
-    "imgAlt": "Schematic map of the Hollywood Hills, West and East, not to scale",
+    "img": "/journal/hollywood-hills-sign-hillside-homes.jpg",
+    "imgAlt": "The Hollywood Sign on Mount Lee above hillside homes in the Hollywood Hills, Los Angeles",
     "body": [
       {
         "k": "p",
@@ -1083,8 +1089,8 @@ export const POSTS: Post[] = [
     "date": "December 17, 2026",
     "iso": "2026-12-17",
     "tag": "Buying",
-    "img": "/journal/sunset-strip-hotels-restaurants-bars-map.png",
-    "imgAlt": "Schematic map of hotels, restaurants and bars along the Sunset Strip in West Hollywood, west to east, not to scale",
+    "img": "/journal/sunset-tower-hotel-sunset-strip.jpg",
+    "imgAlt": "The Art Deco Sunset Tower Hotel on the Sunset Strip in West Hollywood",
     "excerpt": "Where to stay, eat and go out on the Sunset Strip, with addresses, parking tips, the hotel renames to know and a few honest trade-offs.",
     "body": [
       {
@@ -1098,6 +1104,12 @@ export const POSTS: Post[] = [
       {
         "k": "h2",
         "t": "Where Is the Sunset Strip and How Do You Get Around It?"
+      },
+      {
+        "k": "img",
+        "src": "/journal/sunset-strip-hotels-restaurants-bars-map.png",
+        "alt": "Schematic map of hotels, restaurants and bars along the Sunset Strip in West Hollywood, west to east, not to scale",
+        "cap": "Hotels, restaurants and venues from this guide, grouped by street number from Doheny Dr (west) to Crescent Heights Blvd (east). Not to scale."
       },
       {
         "k": "p",
