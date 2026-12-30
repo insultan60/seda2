@@ -59,6 +59,8 @@ export const POSTS: Post[] = [
     "date": "December 28, 2026",
     "iso": "2026-12-28",
     "tag": "Buying",
+    "img": "/journal/hollywood-hills-luxury-home-living-room.jpg",
+    "imgAlt": "Wood-beamed living room with a green tile fireplace at 8757 Arlene Terrace in the Hollywood Hills",
     "excerpt": "What luxury homes in the Hollywood Hills cost, from character houses under $2 million to trophy estates, with real examples and the costs to plan for.",
     "body": [
       {
@@ -328,6 +330,8 @@ export const POSTS: Post[] = [
     "date": "December 28, 2026",
     "iso": "2026-12-28",
     "tag": "Buying",
+    "img": "/journal/los-feliz-map-boundaries.png",
+    "imgAlt": "Schematic map of Los Feliz, Los Angeles: Griffith Park to the north, the LA River to the east and its main pockets, not to scale",
     "excerpt": "Where Los Feliz sits in Los Angeles, its map and boundaries, the 90027 ZIP code, how locals say the name and what living there is like.",
     "body": [
       {
