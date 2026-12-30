@@ -1083,6 +1083,8 @@ export const POSTS: Post[] = [
     "date": "December 17, 2026",
     "iso": "2026-12-17",
     "tag": "Buying",
+    "img": "/journal/sunset-strip-hotels-restaurants-bars-map.png",
+    "imgAlt": "Schematic map of hotels, restaurants and bars along the Sunset Strip in West Hollywood, west to east, not to scale",
     "excerpt": "Where to stay, eat and go out on the Sunset Strip, with addresses, parking tips, the hotel renames to know and a few honest trade-offs.",
     "body": [
       {
